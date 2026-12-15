@@ -17,7 +17,7 @@ jobs:
       - name: Install zip
         run: sudo apt-get update && sudo apt-get install -y zip
       - name: Build plugin zip (refreshes bundled data, repackages)
-        run: ./build/build.sh
+        run: bash ./build/build.sh
       - name: Publish release with plugin asset
         env:
           GH_TOKEN: ${{ github.token }}
