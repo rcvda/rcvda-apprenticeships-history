@@ -1,0 +1,1895 @@
+{
+ "meta": {
+  "title": "Apprenticeships in Tees Valley",
+  "generated": "2026-12-15",
+  "basis": "Learner residence (where the apprentice lives).",
+  "rounding": "Counts rounded to the nearest 10 by DfE; totals of rounded parts may differ slightly from rounded totals.",
+  "gss": {
+   "Hartlepool": "E06000001",
+   "Middlesbrough": "E06000002",
+   "Redcar & Cleveland": "E06000003",
+   "Stockton-on-Tees": "E06000004",
+   "Darlington": "E06000005"
+  },
+  "boroughs": [
+   "Darlington",
+   "Hartlepool",
+   "Middlesbrough",
+   "Redcar & Cleveland",
+   "Stockton-on-Tees"
+  ],
+  "tv_total": "Tees Valley",
+  "benchmarks": [
+   "North East",
+   "England"
+  ],
+  "spine_years": [
+   "2010/11",
+   "2011/12",
+   "2012/13",
+   "2013/14",
+   "2014/15",
+   "2015/16",
+   "2016/17",
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "cuts_years": [
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "ctx_years": [
+   "2017/18",
+   "2018/19",
+   "2019/20",
+   "2020/21",
+   "2021/22",
+   "2022/23",
+   "2023/24",
+   "2024/25"
+  ],
+  "snapshot_year": "2024/25",
+  "latest": "2024/25",
+  "source": {
+   "pcon_lad": {
+    "label": "DfE, Apprenticeships 2024/25 — geography (LAD/PCON) starts, achievements, participation by age, sex, level",
+    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
+   },
+   "detailed": {
+    "label": "DfE, Apprenticeships 2024/25 — geography detailed by sex, level, ethnicity, sector subject area",
+    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
+   },
+   "population": {
+    "label": "DfE, Apprenticeships 2024/25 — starts/participation per 100,000 population",
+    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
+   },
+   "since2010": {
+    "label": "DfE FE data library — apprenticeship starts since May 2010 by local authority (to 2019/20)",
+    "url": "https://www.gov.uk/government/statistical-data-sets/fe-data-library-apprenticeships"
+   },
+   "headline": {
+    "label": "DfE, Apprenticeships 2024/25 — headline full-year by level, levy, age, provider type (national/regional)",
+    "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
+   }
+  },
+  "notes": [
+   "Borough starts, achievements and participation by level, age and sex cover 2019/20 onward; before that, borough data is starts only.",
+   "Ethnicity and sector subject area are a 2024/25 snapshot at borough level.",
+   "Levy split, provider type and the achievement rate are published at England and North East level only.",
+   "The long starts trend is learner-residence based; 2010/11–2018/19 is from the FE data library series, 2019/20 onward from the full-year release."
+  ]
+ },
+ "starts_trend": {
+  "Darlington": {
+   "2010/11": 1430,
+   "2011/12": 1850,
+   "2012/13": 1550,
+   "2013/14": 1230,
+   "2014/15": 1340,
+   "2015/16": 1700,
+   "2016/17": 1410,
+   "2017/18": 900,
+   "2018/19": 980,
+   "2019/20": 750,
+   "2020/21": 730,
+   "2021/22": 910,
+   "2022/23": 910,
+   "2023/24": 820,
+   "2024/25": 860
+  },
+  "Hartlepool": {
+   "2010/11": 1080,
+   "2011/12": 1400,
+   "2012/13": 1240,
+   "2013/14": 1260,
+   "2014/15": 1370,
+   "2015/16": 1460,
+   "2016/17": 1320,
+   "2017/18": 850,
+   "2018/19": 940,
+   "2019/20": 720,
+   "2020/21": 660,
+   "2021/22": 730,
+   "2022/23": 660,
+   "2023/24": 700,
+   "2024/25": 720
+  },
+  "Middlesbrough": {
+   "2010/11": 1750,
+   "2011/12": 1890,
+   "2012/13": 1900,
+   "2013/14": 1480,
+   "2014/15": 1710,
+   "2015/16": 1910,
+   "2016/17": 1860,
+   "2017/18": 1250,
+   "2018/19": 1270,
+   "2019/20": 940,
+   "2020/21": 900,
+   "2021/22": 1020,
+   "2022/23": 1040,
+   "2023/24": 960,
+   "2024/25": 930
+  },
+  "Redcar & Cleveland": {
+   "2010/11": 1860,
+   "2011/12": 2050,
+   "2012/13": 2120,
+   "2013/14": 1690,
+   "2014/15": 1930,
+   "2015/16": 2090,
+   "2016/17": 2110,
+   "2017/18": 1400,
+   "2018/19": 1380,
+   "2019/20": 1100,
+   "2020/21": 980,
+   "2021/22": 1090,
+   "2022/23": 990,
+   "2023/24": 940,
+   "2024/25": 910
+  },
+  "Stockton-on-Tees": {
+   "2010/11": 2290,
+   "2011/12": 2680,
+   "2012/13": 2720,
+   "2013/14": 2340,
+   "2014/15": 2500,
+   "2015/16": 2770,
+   "2016/17": 2460,
+   "2017/18": 1670,
+   "2018/19": 1710,
+   "2019/20": 1360,
+   "2020/21": 1400,
+   "2021/22": 1600,
+   "2022/23": 1430,
+   "2023/24": 1380,
+   "2024/25": 1400
+  },
+  "Tees Valley": {
+   "2010/11": 8410,
+   "2011/12": 9870,
+   "2012/13": 9530,
+   "2013/14": 8000,
+   "2014/15": 8850,
+   "2015/16": 9930,
+   "2016/17": 9160,
+   "2017/18": 6070,
+   "2018/19": 6280,
+   "2019/20": 4870,
+   "2020/21": 4670,
+   "2021/22": 5350,
+   "2022/23": 5030,
+   "2023/24": 4800,
+   "2024/25": 4820
+  },
+  "North East": {
+   "2010/11": 34550,
+   "2011/12": 38340,
+   "2012/13": 35870,
+   "2013/14": 30480,
+   "2014/15": 35220,
+   "2015/16": 38210,
+   "2016/17": 33940,
+   "2017/18": 22640,
+   "2018/19": 23260,
+   "2019/20": 18010,
+   "2020/21": 17310,
+   "2021/22": 19700,
+   "2022/23": 18450,
+   "2023/24": 18710,
+   "2024/25": 18580
+  },
+  "England": {
+   "2010/11": 1367520,
+   "2011/12": 1556250,
+   "2012/13": 1524680,
+   "2013/14": 1315500,
+   "2014/15": 1494090,
+   "2015/16": 1522730,
+   "2016/17": 1478990,
+   "2017/18": 1122870,
+   "2018/19": 1176420,
+   "2019/20": 322530,
+   "2020/21": 321440,
+   "2021/22": 349190,
+   "2022/23": 337140,
+   "2023/24": 339580,
+   "2024/25": 353500
+  }
+ },
+ "headline": {
+  "Darlington": {
+   "2019/20": {
+    "starts": 750,
+    "achievements": 420,
+    "participation": 1710
+   },
+   "2020/21": {
+    "starts": 730,
+    "achievements": 390,
+    "participation": 1610
+   },
+   "2021/22": {
+    "starts": 910,
+    "achievements": 330,
+    "participation": 1770
+   },
+   "2022/23": {
+    "starts": 910,
+    "achievements": 370,
+    "participation": 1910
+   },
+   "2023/24": {
+    "starts": 820,
+    "achievements": 480,
+    "participation": 1800
+   },
+   "2024/25": {
+    "starts": 860,
+    "achievements": 520,
+    "participation": 1810
+   }
+  },
+  "Hartlepool": {
+   "2019/20": {
+    "starts": 720,
+    "achievements": 360,
+    "participation": 1630
+   },
+   "2020/21": {
+    "starts": 660,
+    "achievements": 370,
+    "participation": 1550
+   },
+   "2021/22": {
+    "starts": 730,
+    "achievements": 260,
+    "participation": 1540
+   },
+   "2022/23": {
+    "starts": 660,
+    "achievements": 340,
+    "participation": 1580
+   },
+   "2023/24": {
+    "starts": 700,
+    "achievements": 350,
+    "participation": 1560
+   },
+   "2024/25": {
+    "starts": 720,
+    "achievements": 380,
+    "participation": 1600
+   }
+  },
+  "Middlesbrough": {
+   "2019/20": {
+    "starts": 940,
+    "achievements": 450,
+    "participation": 2130
+   },
+   "2020/21": {
+    "starts": 900,
+    "achievements": 470,
+    "participation": 1980
+   },
+   "2021/22": {
+    "starts": 1020,
+    "achievements": 400,
+    "participation": 2090
+   },
+   "2022/23": {
+    "starts": 1040,
+    "achievements": 450,
+    "participation": 2210
+   },
+   "2023/24": {
+    "starts": 960,
+    "achievements": 520,
+    "participation": 2100
+   },
+   "2024/25": {
+    "starts": 930,
+    "achievements": 560,
+    "participation": 2130
+   }
+  },
+  "Redcar & Cleveland": {
+   "2019/20": {
+    "starts": 1100,
+    "achievements": 520,
+    "participation": 2370
+   },
+   "2020/21": {
+    "starts": 980,
+    "achievements": 560,
+    "participation": 2150
+   },
+   "2021/22": {
+    "starts": 1090,
+    "achievements": 410,
+    "participation": 2230
+   },
+   "2022/23": {
+    "starts": 990,
+    "achievements": 480,
+    "participation": 2270
+   },
+   "2023/24": {
+    "starts": 940,
+    "achievements": 550,
+    "participation": 2190
+   },
+   "2024/25": {
+    "starts": 910,
+    "achievements": 600,
+    "participation": 2110
+   }
+  },
+  "Stockton-on-Tees": {
+   "2019/20": {
+    "starts": 1360,
+    "achievements": 640,
+    "participation": 2980
+   },
+   "2020/21": {
+    "starts": 1400,
+    "achievements": 740,
+    "participation": 2920
+   },
+   "2021/22": {
+    "starts": 1600,
+    "achievements": 640,
+    "participation": 3180
+   },
+   "2022/23": {
+    "starts": 1430,
+    "achievements": 670,
+    "participation": 3230
+   },
+   "2023/24": {
+    "starts": 1380,
+    "achievements": 790,
+    "participation": 3120
+   },
+   "2024/25": {
+    "starts": 1400,
+    "achievements": 840,
+    "participation": 3140
+   }
+  },
+  "Tees Valley": {
+   "2019/20": {
+    "starts": 4870,
+    "achievements": 2390,
+    "participation": 10820
+   },
+   "2020/21": {
+    "starts": 4670,
+    "achievements": 2530,
+    "participation": 10210
+   },
+   "2021/22": {
+    "starts": 5350,
+    "achievements": 2040,
+    "participation": 10810
+   },
+   "2022/23": {
+    "starts": 5030,
+    "achievements": 2310,
+    "participation": 11200
+   },
+   "2023/24": {
+    "starts": 4800,
+    "achievements": 2690,
+    "participation": 10770
+   },
+   "2024/25": {
+    "starts": 4820,
+    "achievements": 2900,
+    "participation": 10790
+   }
+  },
+  "North East": {
+   "2019/20": {
+    "starts": 18010,
+    "achievements": 9260,
+    "participation": 40810
+   },
+   "2020/21": {
+    "starts": 17310,
+    "achievements": 9040,
+    "participation": 38340
+   },
+   "2021/22": {
+    "starts": 19700,
+    "achievements": 7710,
+    "participation": 40120
+   },
+   "2022/23": {
+    "starts": 18450,
+    "achievements": 9390,
+    "participation": 41320
+   },
+   "2023/24": {
+    "starts": 18710,
+    "achievements": 10100,
+    "participation": 40480
+   },
+   "2024/25": {
+    "starts": 18580,
+    "achievements": 11170,
+    "participation": 40880
+   }
+  },
+  "England": {
+   "2019/20": {
+    "starts": 322530,
+    "achievements": 146900,
+    "participation": 718950
+   },
+   "2020/21": {
+    "starts": 321440,
+    "achievements": 156530,
+    "participation": 712990
+   },
+   "2021/22": {
+    "starts": 349190,
+    "achievements": 137220,
+    "participation": 740350
+   },
+   "2022/23": {
+    "starts": 337140,
+    "achievements": 162320,
+    "participation": 752150
+   },
+   "2023/24": {
+    "starts": 339580,
+    "achievements": 178220,
+    "participation": 736530
+   },
+   "2024/25": {
+    "starts": 353500,
+    "achievements": 198330,
+    "participation": 761480
+   }
+  }
+ },
+ "by_level": {
+  "Darlington": {
+   "2019/20": {
+    "Intermediate": 250,
+    "Advanced": 320,
+    "Higher": 180
+   },
+   "2020/21": {
+    "Intermediate": 190,
+    "Advanced": 340,
+    "Higher": 200
+   },
+   "2021/22": {
+    "Intermediate": 250,
+    "Advanced": 430,
+    "Higher": 230
+   },
+   "2022/23": {
+    "Intermediate": 230,
+    "Advanced": 430,
+    "Higher": 250
+   },
+   "2023/24": {
+    "Intermediate": 210,
+    "Advanced": 350,
+    "Higher": 250
+   },
+   "2024/25": {
+    "Intermediate": 190,
+    "Advanced": 390,
+    "Higher": 280
+   }
+  },
+  "Hartlepool": {
+   "2019/20": {
+    "Intermediate": 190,
+    "Advanced": 380,
+    "Higher": 150
+   },
+   "2020/21": {
+    "Intermediate": 190,
+    "Advanced": 330,
+    "Higher": 150
+   },
+   "2021/22": {
+    "Intermediate": 210,
+    "Advanced": 320,
+    "Higher": 200
+   },
+   "2022/23": {
+    "Intermediate": 170,
+    "Advanced": 310,
+    "Higher": 190
+   },
+   "2023/24": {
+    "Intermediate": 160,
+    "Advanced": 350,
+    "Higher": 200
+   },
+   "2024/25": {
+    "Intermediate": 120,
+    "Advanced": 340,
+    "Higher": 260
+   }
+  },
+  "Middlesbrough": {
+   "2019/20": {
+    "Intermediate": 300,
+    "Advanced": 470,
+    "Higher": 160
+   },
+   "2020/21": {
+    "Intermediate": 270,
+    "Advanced": 390,
+    "Higher": 250
+   },
+   "2021/22": {
+    "Intermediate": 320,
+    "Advanced": 440,
+    "Higher": 260
+   },
+   "2022/23": {
+    "Intermediate": 260,
+    "Advanced": 490,
+    "Higher": 290
+   },
+   "2023/24": {
+    "Intermediate": 220,
+    "Advanced": 470,
+    "Higher": 270
+   },
+   "2024/25": {
+    "Intermediate": 180,
+    "Advanced": 440,
+    "Higher": 320
+   }
+  },
+  "Redcar & Cleveland": {
+   "2019/20": {
+    "Intermediate": 360,
+    "Advanced": 560,
+    "Higher": 180
+   },
+   "2020/21": {
+    "Intermediate": 340,
+    "Advanced": 410,
+    "Higher": 230
+   },
+   "2021/22": {
+    "Intermediate": 360,
+    "Advanced": 480,
+    "Higher": 250
+   },
+   "2022/23": {
+    "Intermediate": 250,
+    "Advanced": 450,
+    "Higher": 290
+   },
+   "2023/24": {
+    "Intermediate": 210,
+    "Advanced": 470,
+    "Higher": 270
+   },
+   "2024/25": {
+    "Intermediate": 160,
+    "Advanced": 440,
+    "Higher": 300
+   }
+  },
+  "Stockton-on-Tees": {
+   "2019/20": {
+    "Intermediate": 430,
+    "Advanced": 620,
+    "Higher": 310
+   },
+   "2020/21": {
+    "Intermediate": 430,
+    "Advanced": 600,
+    "Higher": 380
+   },
+   "2021/22": {
+    "Intermediate": 430,
+    "Advanced": 750,
+    "Higher": 410
+   },
+   "2022/23": {
+    "Intermediate": 310,
+    "Advanced": 690,
+    "Higher": 430
+   },
+   "2023/24": {
+    "Intermediate": 280,
+    "Advanced": 670,
+    "Higher": 430
+   },
+   "2024/25": {
+    "Intermediate": 230,
+    "Advanced": 640,
+    "Higher": 530
+   }
+  },
+  "Tees Valley": {
+   "2019/20": {
+    "Intermediate": 1530,
+    "Advanced": 2350,
+    "Higher": 980
+   },
+   "2020/21": {
+    "Intermediate": 1420,
+    "Advanced": 2070,
+    "Higher": 1210
+   },
+   "2021/22": {
+    "Intermediate": 1570,
+    "Advanced": 2420,
+    "Higher": 1350
+   },
+   "2022/23": {
+    "Intermediate": 1220,
+    "Advanced": 2370,
+    "Higher": 1450
+   },
+   "2023/24": {
+    "Intermediate": 1080,
+    "Advanced": 2310,
+    "Higher": 1420
+   },
+   "2024/25": {
+    "Intermediate": 880,
+    "Advanced": 2250,
+    "Higher": 1690
+   }
+  },
+  "North East": {
+   "2019/20": {
+    "Intermediate": 5570,
+    "Advanced": 8280,
+    "Higher": 4170
+   },
+   "2020/21": {
+    "Intermediate": 4770,
+    "Advanced": 8030,
+    "Higher": 4510
+   },
+   "2021/22": {
+    "Intermediate": 5670,
+    "Advanced": 8980,
+    "Higher": 5050
+   },
+   "2022/23": {
+    "Intermediate": 4440,
+    "Advanced": 8750,
+    "Higher": 5260
+   },
+   "2023/24": {
+    "Intermediate": 4550,
+    "Advanced": 8600,
+    "Higher": 5560
+   },
+   "2024/25": {
+    "Intermediate": 3840,
+    "Advanced": 8410,
+    "Higher": 6330
+   }
+  },
+  "England": {
+   "2019/20": {
+    "Intermediate": 99220,
+    "Advanced": 140840,
+    "Higher": 82460
+   },
+   "2020/21": {
+    "Intermediate": 84150,
+    "Advanced": 138490,
+    "Higher": 98810
+   },
+   "2021/22": {
+    "Intermediate": 91520,
+    "Advanced": 151310,
+    "Higher": 106360
+   },
+   "2022/23": {
+    "Intermediate": 76280,
+    "Advanced": 147930,
+    "Higher": 112930
+   },
+   "2023/24": {
+    "Intermediate": 70840,
+    "Advanced": 146520,
+    "Higher": 122230
+   },
+   "2024/25": {
+    "Intermediate": 65680,
+    "Advanced": 147090,
+    "Higher": 140730
+   }
+  }
+ },
+ "by_age": {
+  "Darlington": {
+   "2019/20": {
+    "Under 19": 200,
+    "19-24": 180,
+    "25+": 370
+   },
+   "2020/21": {
+    "Under 19": 170,
+    "19-24": 210,
+    "25+": 360
+   },
+   "2021/22": {
+    "Under 19": 220,
+    "19-24": 240,
+    "25+": 450
+   },
+   "2022/23": {
+    "Under 19": 220,
+    "19-24": 220,
+    "25+": 470
+   },
+   "2023/24": {
+    "Under 19": 220,
+    "19-24": 230,
+    "25+": 360
+   },
+   "2024/25": {
+    "Under 19": 210,
+    "19-24": 230,
+    "25+": 420
+   }
+  },
+  "Hartlepool": {
+   "2019/20": {
+    "Under 19": 190,
+    "19-24": 240,
+    "25+": 290
+   },
+   "2020/21": {
+    "Under 19": 180,
+    "19-24": 200,
+    "25+": 280
+   },
+   "2021/22": {
+    "Under 19": 180,
+    "19-24": 220,
+    "25+": 320
+   },
+   "2022/23": {
+    "Under 19": 190,
+    "19-24": 200,
+    "25+": 280
+   },
+   "2023/24": {
+    "Under 19": 200,
+    "19-24": 200,
+    "25+": 300
+   },
+   "2024/25": {
+    "Under 19": 180,
+    "19-24": 190,
+    "25+": 340
+   }
+  },
+  "Middlesbrough": {
+   "2019/20": {
+    "Under 19": 230,
+    "19-24": 250,
+    "25+": 460
+   },
+   "2020/21": {
+    "Under 19": 190,
+    "19-24": 260,
+    "25+": 450
+   },
+   "2021/22": {
+    "Under 19": 230,
+    "19-24": 270,
+    "25+": 520
+   },
+   "2022/23": {
+    "Under 19": 250,
+    "19-24": 290,
+    "25+": 500
+   },
+   "2023/24": {
+    "Under 19": 260,
+    "19-24": 250,
+    "25+": 450
+   },
+   "2024/25": {
+    "Under 19": 210,
+    "19-24": 230,
+    "25+": 500
+   }
+  },
+  "Redcar & Cleveland": {
+   "2019/20": {
+    "Under 19": 290,
+    "19-24": 340,
+    "25+": 480
+   },
+   "2020/21": {
+    "Under 19": 280,
+    "19-24": 280,
+    "25+": 420
+   },
+   "2021/22": {
+    "Under 19": 290,
+    "19-24": 320,
+    "25+": 490
+   },
+   "2022/23": {
+    "Under 19": 270,
+    "19-24": 250,
+    "25+": 460
+   },
+   "2023/24": {
+    "Under 19": 280,
+    "19-24": 270,
+    "25+": 400
+   },
+   "2024/25": {
+    "Under 19": 220,
+    "19-24": 270,
+    "25+": 430
+   }
+  },
+  "Stockton-on-Tees": {
+   "2019/20": {
+    "Under 19": 330,
+    "19-24": 370,
+    "25+": 670
+   },
+   "2020/21": {
+    "Under 19": 360,
+    "19-24": 410,
+    "25+": 640
+   },
+   "2021/22": {
+    "Under 19": 400,
+    "19-24": 450,
+    "25+": 740
+   },
+   "2022/23": {
+    "Under 19": 380,
+    "19-24": 400,
+    "25+": 660
+   },
+   "2023/24": {
+    "Under 19": 360,
+    "19-24": 360,
+    "25+": 650
+   },
+   "2024/25": {
+    "Under 19": 360,
+    "19-24": 360,
+    "25+": 680
+   }
+  },
+  "Tees Valley": {
+   "2019/20": {
+    "Under 19": 1240,
+    "19-24": 1380,
+    "25+": 2270
+   },
+   "2020/21": {
+    "Under 19": 1180,
+    "19-24": 1360,
+    "25+": 2150
+   },
+   "2021/22": {
+    "Under 19": 1320,
+    "19-24": 1500,
+    "25+": 2520
+   },
+   "2022/23": {
+    "Under 19": 1310,
+    "19-24": 1360,
+    "25+": 2370
+   },
+   "2023/24": {
+    "Under 19": 1320,
+    "19-24": 1310,
+    "25+": 2160
+   },
+   "2024/25": {
+    "Under 19": 1180,
+    "19-24": 1280,
+    "25+": 2370
+   }
+  },
+  "North East": {
+   "2019/20": {
+    "Under 19": 4880,
+    "19-24": 5110,
+    "25+": 8030
+   },
+   "2020/21": {
+    "Under 19": 4160,
+    "19-24": 4860,
+    "25+": 8290
+   },
+   "2021/22": {
+    "Under 19": 4990,
+    "19-24": 5580,
+    "25+": 9130
+   },
+   "2022/23": {
+    "Under 19": 4900,
+    "19-24": 4940,
+    "25+": 8610
+   },
+   "2023/24": {
+    "Under 19": 5340,
+    "19-24": 4850,
+    "25+": 8530
+   },
+   "2024/25": {
+    "Under 19": 4670,
+    "19-24": 4960,
+    "25+": 8940
+   }
+  },
+  "England": {
+   "2019/20": {
+    "Under 19": 76270,
+    "19-24": 95290,
+    "25+": 150960
+   },
+   "2020/21": {
+    "Under 19": 65150,
+    "19-24": 94610,
+    "25+": 161690
+   },
+   "2021/22": {
+    "Under 19": 77520,
+    "19-24": 106330,
+    "25+": 165340
+   },
+   "2022/23": {
+    "Under 19": 77720,
+    "19-24": 98800,
+    "25+": 160620
+   },
+   "2023/24": {
+    "Under 19": 78930,
+    "19-24": 96130,
+    "25+": 164520
+   },
+   "2024/25": {
+    "Under 19": 74990,
+    "19-24": 97240,
+    "25+": 181270
+   }
+  }
+ },
+ "by_sex": {
+  "Darlington": {
+   "2019/20": {
+    "Male": 360,
+    "Female": 390
+   },
+   "2020/21": {
+    "Male": 330,
+    "Female": 400
+   },
+   "2021/22": {
+    "Male": 430,
+    "Female": 480
+   },
+   "2022/23": {
+    "Male": 450,
+    "Female": 460
+   },
+   "2023/24": {
+    "Male": 380,
+    "Female": 440
+   },
+   "2024/25": {
+    "Male": 430,
+    "Female": 430
+   }
+  },
+  "Hartlepool": {
+   "2019/20": {
+    "Male": 370,
+    "Female": 350
+   },
+   "2020/21": {
+    "Male": 350,
+    "Female": 320
+   },
+   "2021/22": {
+    "Male": 400,
+    "Female": 330
+   },
+   "2022/23": {
+    "Male": 370,
+    "Female": 300
+   },
+   "2023/24": {
+    "Male": 380,
+    "Female": 320
+   },
+   "2024/25": {
+    "Male": 360,
+    "Female": 350
+   }
+  },
+  "Middlesbrough": {
+   "2019/20": {
+    "Male": 460,
+    "Female": 480
+   },
+   "2020/21": {
+    "Male": 400,
+    "Female": 500
+   },
+   "2021/22": {
+    "Male": 470,
+    "Female": 550
+   },
+   "2022/23": {
+    "Male": 530,
+    "Female": 510
+   },
+   "2023/24": {
+    "Male": 450,
+    "Female": 510
+   },
+   "2024/25": {
+    "Male": 460,
+    "Female": 470
+   }
+  },
+  "Redcar & Cleveland": {
+   "2019/20": {
+    "Male": 610,
+    "Female": 500
+   },
+   "2020/21": {
+    "Male": 450,
+    "Female": 530
+   },
+   "2021/22": {
+    "Male": 570,
+    "Female": 520
+   },
+   "2022/23": {
+    "Male": 510,
+    "Female": 470
+   },
+   "2023/24": {
+    "Male": 450,
+    "Female": 500
+   },
+   "2024/25": {
+    "Male": 430,
+    "Female": 480
+   }
+  },
+  "Stockton-on-Tees": {
+   "2019/20": {
+    "Male": 660,
+    "Female": 700
+   },
+   "2020/21": {
+    "Male": 660,
+    "Female": 740
+   },
+   "2021/22": {
+    "Male": 800,
+    "Female": 800
+   },
+   "2022/23": {
+    "Male": 730,
+    "Female": 710
+   },
+   "2023/24": {
+    "Male": 720,
+    "Female": 660
+   },
+   "2024/25": {
+    "Male": 670,
+    "Female": 730
+   }
+  },
+  "Tees Valley": {
+   "2019/20": {
+    "Male": 2460,
+    "Female": 2420
+   },
+   "2020/21": {
+    "Male": 2190,
+    "Female": 2490
+   },
+   "2021/22": {
+    "Male": 2670,
+    "Female": 2680
+   },
+   "2022/23": {
+    "Male": 2590,
+    "Female": 2450
+   },
+   "2023/24": {
+    "Male": 2380,
+    "Female": 2430
+   },
+   "2024/25": {
+    "Male": 2350,
+    "Female": 2460
+   }
+  },
+  "North East": {
+   "2019/20": {
+    "Male": 9500,
+    "Female": 8510
+   },
+   "2020/21": {
+    "Male": 8500,
+    "Female": 8810
+   },
+   "2021/22": {
+    "Male": 10260,
+    "Female": 9450
+   },
+   "2022/23": {
+    "Male": 9620,
+    "Female": 8840
+   },
+   "2023/24": {
+    "Male": 9260,
+    "Female": 9460
+   },
+   "2024/25": {
+    "Male": 9390,
+    "Female": 9180
+   }
+  },
+  "England": {
+   "2019/20": {
+    "Male": 165160,
+    "Female": 157370
+   },
+   "2020/21": {
+    "Male": 149640,
+    "Female": 171800
+   },
+   "2021/22": {
+    "Male": 171880,
+    "Female": 177310
+   },
+   "2022/23": {
+    "Male": 164620,
+    "Female": 172510
+   },
+   "2023/24": {
+    "Male": 162370,
+    "Female": 177210
+   },
+   "2024/25": {
+    "Male": 168000,
+    "Female": 185500
+   }
+  }
+ },
+ "per_capita": {
+  "Darlington": {
+   "2019/20": {
+    "starts": 750,
+    "population": 65015,
+    "per100k": 1157.0
+   },
+   "2020/21": {
+    "starts": 730,
+    "population": 65207,
+    "per100k": 1123.0
+   },
+   "2021/22": {
+    "starts": 910,
+    "population": 66225,
+    "per100k": 1373.0
+   },
+   "2022/23": {
+    "starts": 910,
+    "population": 66952,
+    "per100k": 1359.0
+   },
+   "2023/24": {
+    "starts": 820,
+    "population": 67808,
+    "per100k": 1205.0
+   },
+   "2024/25": {
+    "starts": 860,
+    "population": 68652,
+    "per100k": 1259.0
+   }
+  },
+  "Hartlepool": {
+   "2019/20": {
+    "starts": 720,
+    "population": 56587,
+    "per100k": 1265.0
+   },
+   "2020/21": {
+    "starts": 660,
+    "population": 56435,
+    "per100k": 1177.0
+   },
+   "2021/22": {
+    "starts": 730,
+    "population": 56627,
+    "per100k": 1280.0
+   },
+   "2022/23": {
+    "starts": 660,
+    "population": 57617,
+    "per100k": 1152.0
+   },
+   "2023/24": {
+    "starts": 700,
+    "population": 58719,
+    "per100k": 1192.0
+   },
+   "2024/25": {
+    "starts": 720,
+    "population": 59988,
+    "per100k": 1194.0
+   }
+  },
+  "Middlesbrough": {
+   "2019/20": {
+    "starts": 940,
+    "population": 88648,
+    "per100k": 1056.0
+   },
+   "2020/21": {
+    "starts": 900,
+    "population": 88656,
+    "per100k": 1015.0
+   },
+   "2021/22": {
+    "starts": 1020,
+    "population": 89644,
+    "per100k": 1133.0
+   },
+   "2022/23": {
+    "starts": 1040,
+    "population": 93753,
+    "per100k": 1106.0
+   },
+   "2023/24": {
+    "starts": 960,
+    "population": 96747,
+    "per100k": 992.0
+   },
+   "2024/25": {
+    "starts": 930,
+    "population": 98418,
+    "per100k": 949.0
+   }
+  },
+  "Redcar & Cleveland": {
+   "2019/20": {
+    "starts": 1100,
+    "population": 80965,
+    "per100k": 1361.0
+   },
+   "2020/21": {
+    "starts": 980,
+    "population": 80710,
+    "per100k": 1213.0
+   },
+   "2021/22": {
+    "starts": 1090,
+    "population": 80501,
+    "per100k": 1355.0
+   },
+   "2022/23": {
+    "starts": 990,
+    "population": 80730,
+    "per100k": 1220.0
+   },
+   "2023/24": {
+    "starts": 940,
+    "population": 81130,
+    "per100k": 1164.0
+   },
+   "2024/25": {
+    "starts": 910,
+    "population": 81553,
+    "per100k": 1113.0
+   }
+  },
+  "Stockton-on-Tees": {
+   "2019/20": {
+    "starts": 1360,
+    "population": 121604,
+    "per100k": 1119.0
+   },
+   "2020/21": {
+    "starts": 1400,
+    "population": 120808,
+    "per100k": 1161.0
+   },
+   "2021/22": {
+    "starts": 1600,
+    "population": 121014,
+    "per100k": 1321.0
+   },
+   "2022/23": {
+    "starts": 1430,
+    "population": 123225,
+    "per100k": 1162.0
+   },
+   "2023/24": {
+    "starts": 1380,
+    "population": 125126,
+    "per100k": 1101.0
+   },
+   "2024/25": {
+    "starts": 1400,
+    "population": 126844,
+    "per100k": 1105.0
+   }
+  },
+  "North East": {
+   "2019/20": {
+    "starts": 18010,
+    "population": 1635738,
+    "per100k": 1101.0
+   },
+   "2020/21": {
+    "starts": 17310,
+    "population": 1632813,
+    "per100k": 1060.0
+   },
+   "2021/22": {
+    "starts": 19700,
+    "population": 1635449,
+    "per100k": 1205.0
+   },
+   "2022/23": {
+    "starts": 18450,
+    "population": 1658911,
+    "per100k": 1112.0
+   },
+   "2023/24": {
+    "starts": 18710,
+    "population": 1684158,
+    "per100k": 1111.0
+   },
+   "2024/25": {
+    "starts": 18580,
+    "population": 1706169,
+    "per100k": 1089.0
+   }
+  },
+  "England": {
+   "2019/20": {
+    "starts": 322530,
+    "population": 35422127,
+    "per100k": 911.0
+   },
+   "2020/21": {
+    "starts": 321440,
+    "population": 35469420,
+    "per100k": 906.0
+   },
+   "2021/22": {
+    "starts": 349190,
+    "population": 35618031,
+    "per100k": 980.0
+   },
+   "2022/23": {
+    "starts": 337140,
+    "population": 35932530,
+    "per100k": 938.0
+   },
+   "2023/24": {
+    "starts": 339580,
+    "population": 36441725,
+    "per100k": 932.0
+   },
+   "2024/25": {
+    "starts": 353500,
+    "population": 36870761,
+    "per100k": 959.0
+   }
+  }
+ },
+ "ethnicity": {
+  "Darlington": {
+   "Asian / Asian British": 20,
+   "Black / African / Caribbean / Black British": 0,
+   "Mixed / Multiple ethnic groups": 20,
+   "Other ethnic group": 0,
+   "Unknown": 10,
+   "White": 810
+  },
+  "Hartlepool": {
+   "Asian / Asian British": 10,
+   "Black / African / Caribbean / Black British": 0,
+   "Mixed / Multiple ethnic groups": 0,
+   "Other ethnic group": 0,
+   "Unknown": 0,
+   "White": 690
+  },
+  "Middlesbrough": {
+   "Asian / Asian British": 60,
+   "Black / African / Caribbean / Black British": 30,
+   "Mixed / Multiple ethnic groups": 20,
+   "Other ethnic group": 10,
+   "Unknown": 10,
+   "White": 810
+  },
+  "Redcar & Cleveland": {
+   "Asian / Asian British": 10,
+   "Black / African / Caribbean / Black British": 10,
+   "Mixed / Multiple ethnic groups": 10,
+   "Other ethnic group": 0,
+   "Unknown": 10,
+   "White": 870
+  },
+  "Stockton-on-Tees": {
+   "Asian / Asian British": 40,
+   "Black / African / Caribbean / Black British": 30,
+   "Mixed / Multiple ethnic groups": 30,
+   "Other ethnic group": 0,
+   "Unknown": 10,
+   "White": 1300
+  },
+  "Tees Valley": {
+   "Asian / Asian British": 140,
+   "Black / African / Caribbean / Black British": 70,
+   "Mixed / Multiple ethnic groups": 80,
+   "Other ethnic group": 10,
+   "Unknown": 40,
+   "White": 4480
+  },
+  "North East": {
+   "Asian / Asian British": 400,
+   "Black / African / Caribbean / Black British": 240,
+   "Mixed / Multiple ethnic groups": 260,
+   "Other ethnic group": 60,
+   "Unknown": 270,
+   "White": 17350
+  },
+  "England": {
+   "Asian / Asian British": 28490,
+   "Black / African / Caribbean / Black British": 17450,
+   "Mixed / Multiple ethnic groups": 13200,
+   "Other ethnic group": 3740,
+   "Unknown": 4970,
+   "White": 285660
+  }
+ },
+ "ssa": {
+  "Darlington": {
+   "Agriculture, Horticulture and Animal Care": 10,
+   "Arts, Media and Publishing": 0,
+   "Business, Administration and Law": 330,
+   "Construction, Planning and the Built Environment": 70,
+   "Digital Technology": 70,
+   "Education and Training": 20,
+   "Engineering and Manufacturing Technologies": 110,
+   "Health, Public Services and Care": 170,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 20,
+   "Retail and Commercial Enterprise": 70,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "Hartlepool": {
+   "Agriculture, Horticulture and Animal Care": 10,
+   "Arts, Media and Publishing": 0,
+   "Business, Administration and Law": 180,
+   "Construction, Planning and the Built Environment": 90,
+   "Digital Technology": 40,
+   "Education and Training": 20,
+   "Engineering and Manufacturing Technologies": 130,
+   "Health, Public Services and Care": 200,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 10,
+   "Retail and Commercial Enterprise": 50,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "Middlesbrough": {
+   "Agriculture, Horticulture and Animal Care": 10,
+   "Arts, Media and Publishing": 10,
+   "Business, Administration and Law": 250,
+   "Construction, Planning and the Built Environment": 90,
+   "Digital Technology": 40,
+   "Education and Training": 40,
+   "Engineering and Manufacturing Technologies": 130,
+   "Health, Public Services and Care": 290,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 10,
+   "Retail and Commercial Enterprise": 70,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "Redcar & Cleveland": {
+   "Agriculture, Horticulture and Animal Care": 10,
+   "Arts, Media and Publishing": 0,
+   "Business, Administration and Law": 270,
+   "Construction, Planning and the Built Environment": 100,
+   "Digital Technology": 40,
+   "Education and Training": 30,
+   "Engineering and Manufacturing Technologies": 140,
+   "Health, Public Services and Care": 240,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 20,
+   "Retail and Commercial Enterprise": 60,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "Stockton-on-Tees": {
+   "Agriculture, Horticulture and Animal Care": 10,
+   "Arts, Media and Publishing": 10,
+   "Business, Administration and Law": 440,
+   "Construction, Planning and the Built Environment": 140,
+   "Digital Technology": 90,
+   "Education and Training": 30,
+   "Engineering and Manufacturing Technologies": 220,
+   "Health, Public Services and Care": 330,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 20,
+   "Retail and Commercial Enterprise": 100,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "Tees Valley": {
+   "Agriculture, Horticulture and Animal Care": 50,
+   "Arts, Media and Publishing": 20,
+   "Business, Administration and Law": 1470,
+   "Construction, Planning and the Built Environment": 490,
+   "Digital Technology": 280,
+   "Education and Training": 140,
+   "Engineering and Manufacturing Technologies": 730,
+   "Health, Public Services and Care": 1230,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 80,
+   "Retail and Commercial Enterprise": 350,
+   "Science and Mathematics": 0,
+   "Social Sciences": 0
+  },
+  "North East": {
+   "Agriculture, Horticulture and Animal Care": 250,
+   "Arts, Media and Publishing": 100,
+   "Business, Administration and Law": 5460,
+   "Construction, Planning and the Built Environment": 2010,
+   "Digital Technology": 1220,
+   "Education and Training": 460,
+   "Engineering and Manufacturing Technologies": 2810,
+   "Health, Public Services and Care": 4780,
+   "History, Philosophy and Theology": 0,
+   "Leisure, Travel and Tourism": 210,
+   "Retail and Commercial Enterprise": 1240,
+   "Science and Mathematics": 30,
+   "Social Sciences": 10
+  },
+  "England": {
+   "Agriculture, Horticulture and Animal Care": 6020,
+   "Arts, Media and Publishing": 1690,
+   "Business, Administration and Law": 103890,
+   "Construction, Planning and the Built Environment": 24590,
+   "Digital Technology": 31620,
+   "Education and Training": 10660,
+   "Engineering and Manufacturing Technologies": 46070,
+   "Health, Public Services and Care": 96320,
+   "History, Philosophy and Theology": 10,
+   "Leisure, Travel and Tourism": 3960,
+   "Retail and Commercial Enterprise": 27860,
+   "Science and Mathematics": 570,
+   "Social Sciences": 270
+  }
+ },
+ "context": {
+  "levy": {
+   "North East": {
+    "2017/18": {
+     "Other": 11410,
+     "Supported by ASA levy funds": 11230
+    },
+    "2018/19": {
+     "Other": 9770,
+     "Supported by ASA levy funds": 13490
+    },
+    "2019/20": {
+     "Other": 6480,
+     "Supported by ASA levy funds": 11540
+    },
+    "2020/21": {
+     "Other": 6360,
+     "Supported by ASA levy funds": 10950
+    },
+    "2021/22": {
+     "Other": 6870,
+     "Supported by ASA levy funds": 12830
+    },
+    "2022/23": {
+     "Other": 5590,
+     "Supported by ASA levy funds": 12870
+    },
+    "2023/24": {
+     "Other": 6130,
+     "Supported by ASA levy funds": 12590
+    },
+    "2024/25": {
+     "Other": 5780,
+     "Supported by ASA levy funds": 12790
+    }
+   },
+   "England": {
+    "2017/18": {
+     "Other": 189720,
+     "Supported by ASA levy funds": 186040
+    },
+    "2018/19": {
+     "Other": 169460,
+     "Supported by ASA levy funds": 223910
+    },
+    "2019/20": {
+     "Other": 113250,
+     "Supported by ASA levy funds": 209280
+    },
+    "2020/21": {
+     "Other": 116110,
+     "Supported by ASA levy funds": 205330
+    },
+    "2021/22": {
+     "Other": 123600,
+     "Supported by ASA levy funds": 225590
+    },
+    "2022/23": {
+     "Other": 107410,
+     "Supported by ASA levy funds": 229720
+    },
+    "2023/24": {
+     "Other": 108570,
+     "Supported by ASA levy funds": 231010
+    },
+    "2024/25": {
+     "Other": 110160,
+     "Supported by ASA levy funds": 243340
+    }
+   }
+  },
+  "provider": {
+   "North East": {
+    "2017/18": {
+     "General FE College incl Tertiary": 6970,
+     "Local Authority": 1390,
+     "Other": 1830,
+     "Private Sector Public Funded": 12370,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 80
+    },
+    "2018/19": {
+     "General FE College incl Tertiary": 7270,
+     "Local Authority": 1270,
+     "Other": 1980,
+     "Private Sector Public Funded": 12660,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 80
+    },
+    "2019/20": {
+     "General FE College incl Tertiary": 5870,
+     "Local Authority": 910,
+     "Other": 2080,
+     "Private Sector Public Funded": 9040,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 110
+    },
+    "2020/21": {
+     "General FE College incl Tertiary": 4790,
+     "Local Authority": 770,
+     "Other": 2810,
+     "Private Sector Public Funded": 8880,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 60
+    },
+    "2021/22": {
+     "General FE College incl Tertiary": 5400,
+     "Local Authority": 610,
+     "Other": 2320,
+     "Private Sector Public Funded": 11250,
+     "Schools": 0,
+     "Sixth Form College": 10,
+     "Special College": 120
+    },
+    "2022/23": {
+     "General FE College incl Tertiary": 4730,
+     "Local Authority": 550,
+     "Other": 2580,
+     "Private Sector Public Funded": 10490,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 110
+    },
+    "2023/24": {
+     "General FE College incl Tertiary": 4930,
+     "Local Authority": 560,
+     "Other": 2270,
+     "Private Sector Public Funded": 10870,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 80
+    },
+    "2024/25": {
+     "General FE College incl Tertiary": 5010,
+     "Local Authority": 590,
+     "Other": 2420,
+     "Private Sector Public Funded": 10460,
+     "Schools": 0,
+     "Sixth Form College": 0,
+     "Special College": 100
+    }
+   },
+   "England": {
+    "2017/18": {
+     "General FE College incl Tertiary": 99220,
+     "Local Authority": 6110,
+     "Other": 37830,
+     "Private Sector Public Funded": 228090,
+     "Schools": 150,
+     "Sixth Form College": 1360,
+     "Special College": 3000
+    },
+    "2018/19": {
+     "General FE College incl Tertiary": 93200,
+     "Local Authority": 5600,
+     "Other": 42000,
+     "Private Sector Public Funded": 249060,
+     "Schools": 200,
+     "Sixth Form College": 890,
+     "Special College": 2420
+    },
+    "2019/20": {
+     "General FE College incl Tertiary": 73560,
+     "Local Authority": 3840,
+     "Other": 45990,
+     "Private Sector Public Funded": 195560,
+     "Schools": 110,
+     "Sixth Form College": 520,
+     "Special College": 2960
+    },
+    "2020/21": {
+     "General FE College incl Tertiary": 59500,
+     "Local Authority": 3570,
+     "Other": 48860,
+     "Private Sector Public Funded": 206860,
+     "Schools": 30,
+     "Sixth Form College": 630,
+     "Special College": 2000
+    },
+    "2021/22": {
+     "General FE College incl Tertiary": 65280,
+     "Local Authority": 3240,
+     "Other": 49720,
+     "Private Sector Public Funded": 227620,
+     "Schools": 140,
+     "Sixth Form College": 510,
+     "Special College": 2670
+    },
+    "2022/23": {
+     "General FE College incl Tertiary": 58700,
+     "Local Authority": 2580,
+     "Other": 52260,
+     "Private Sector Public Funded": 220820,
+     "Schools": 200,
+     "Sixth Form College": 340,
+     "Special College": 2250
+    },
+    "2023/24": {
+     "General FE College incl Tertiary": 58280,
+     "Local Authority": 2550,
+     "Other": 49410,
+     "Private Sector Public Funded": 226470,
+     "Schools": 210,
+     "Sixth Form College": 320,
+     "Special College": 2350
+    },
+    "2024/25": {
+     "General FE College incl Tertiary": 56260,
+     "Local Authority": 2280,
+     "Other": 50540,
+     "Other Public Funded i.e LA's and HE": 0,
+     "Private Sector Public Funded": 241530,
+     "Schools": 220,
+     "Sixth Form College": 340,
+     "Special College": 2320,
+     "Unknown": 0
+    }
+   }
+  },
+  "achievement_rate": {
+   "England": {
+    "2021/22": 53.4,
+    "2022/23": 54.6,
+    "2023/24": 60.5
+   }
+  },
+  "vacancies": {
+   "England": {
+    "2018/19": {
+     "vacancies": 303440,
+     "adverts": 222890
+    },
+    "2019/20": {
+     "vacancies": 197070,
+     "adverts": 132010
+    },
+    "2020/21": {
+     "vacancies": 268930,
+     "adverts": 181830
+    },
+    "2021/22": {
+     "vacancies": 378850,
+     "adverts": 249010
+    },
+    "2022/23": {
+     "vacancies": 297450,
+     "adverts": 181110
+    },
+    "2023/24": {
+     "vacancies": 211780,
+     "adverts": 133110
+    },
+    "2024/25": {
+     "vacancies": 195440,
+     "adverts": 115640
+    },
+    "2025/26": {
+     "vacancies": 32650,
+     "adverts": 23730
+    }
+   }
+  }
+ }
+}

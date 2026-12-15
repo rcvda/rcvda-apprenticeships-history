@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rcvda-apprenticeships-history - Tees Valley apprenticeships long-view dashboard (WordPress plugin)"
+type: software
+authors:
+  - family-names: "Neal"
+    given-names: "Peter"
+    orcid: "https://orcid.org/0009-0005-8101-5785"
+    affiliation: "Redcar and Cleveland Voluntary Development Agency (RCVDA)"
+repository-code: "https://github.com/rcvda/rcvda-apprenticeships-history"
+license: MIT
+keywords: ["apprenticeships","Tees Valley","dashboard","wordpress","history"]
