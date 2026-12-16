@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       RCVDA Apprenticeships — Long View
  * Description:       The long-view apprenticeships retrospective for the five Tees Valley authorities (2010/11 onward), via the [rcvda_apprenticeships_history] shortcode — the pre-levy peak, the post-2017 fall and the shift up the levels, with the same hand-built SVG panels as the current-system dashboard. Reads the shared open-data repo rcvda/tees-valley-apprenticeships over jsDelivr, with a bundled fallback.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Author:            RCVDA
  * License:           MIT
  * Text Domain:       rcvda-apprenticeships-history
@@ -13,7 +13,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'RCVDA_APH_VER', '0.1.0' );
+define( 'RCVDA_APH_VER', '0.1.1' );
 define( 'RCVDA_APH_URL', plugin_dir_url( __FILE__ ) );
 
 function rcvda_aph_default_ref() { return apply_filters( 'rcvda_aph_ref', 'main' ); }

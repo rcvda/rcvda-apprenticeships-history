@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: MIT
 
 The long-view apprenticeships retrospective for the five Tees Valley authorities (2010/11 onward).
@@ -21,6 +21,9 @@ breakdowns beyond total starts begin 2019/20; ethnicity and sector subject area 
 [rcvda_apprenticeships_history title="none"]    — suppress the masthead heading
 
 == Changelog ==
+
+= 0.1.1 =
+Choropleth projection fix: apply the cosine-of-latitude correction so the Tees Valley map is drawn in correct proportions (it was stretched east-west).
 
 = 0.1.0 =
 Initial release. The long-view retrospective, sharing the renderer and dataset of rcvda-apprenticeships
