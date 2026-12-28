@@ -65,6 +65,8 @@ function cntClause(num,den,unit,denunit){if(num==null)return "";var s=" · "+com
 function gbp(v){if(v==null)return "—";var a=Math.abs(v);if(a>=1e9)return "£"+(Math.round(v/1e8)/10)+"bn";if(a>=1e6)return "£"+(Math.round(v/1e5)/10)+"m";if(a>=1e3)return "£"+Math.round(v/1e3)+"k";return "£"+Math.round(v);}
 function fcyl(y){return String(y).replace("-","/");}
 var FUNDSRC="DfE/ESFA provider funding (final funded values); provider region from the Ofsted FE & skills provider list";
+var PROV_SHORT={"10006341":"ETC","10002917":"Hartlepool College"};
+function provName(name,uk){if(uk&&PROV_SHORT[uk])return PROV_SHORT[uk];return String(name).replace(/\s+(Limited|Ltd\.?|LLP|PLC)$/i,"");}
 
 var TIP;
 function tipEl(){if(!TIP){TIP=document.createElement("div");TIP.className="aptip";document.body.appendChild(TIP);}return TIP;}
@@ -370,11 +372,11 @@ function render(host,D,geo){
       {label:"Other (legacy)",color:af(4),values:FY.map(function(y){return fEng[y].other;})}]});
     var _ph=host.querySelector("#c-fund-prov");
     if(_ph){var _mx=fprovLatest.length?fprovLatest[0].total:1;
-      _ph.innerHTML='<div class="hbars">'+fprovLatest.map(function(p){var w=_mx>0?Math.round(p.total/_mx*100):0;
-        return '<div class="hbar" title="Levy '+gbp(p.levy)+' \u00b7 Non-levy '+gbp(p.nonlevy)+(p.other?(" \u00b7 Other "+gbp(p.other)):"")+'"><span class="hbar-l">'+p.name+'</span><span class="hbar-t"><span class="hbar-f" style="width:'+w+'%;background:'+af(0)+'"></span></span><span class="hbar-v">'+gbp(p.total)+'</span></div>';}).join("")+'</div>';}
-    var _agg={};FY.forEach(function(y){(PF.tv_providers[FB][y]||[]).forEach(function(p){var e=_agg[p.ukprn]=_agg[p.ukprn]||{name:p.name,yv:{}};e.name=p.name;e.yv[y]=p.total;});});
+      _ph.innerHTML='<div class="hbars hbars-wide">'+fprovLatest.map(function(p){var w=_mx>0?Math.round(p.total/_mx*100):0;
+        return '<div class="hbar" title="Levy '+gbp(p.levy)+' \u00b7 Non-levy '+gbp(p.nonlevy)+(p.other?(" \u00b7 Other "+gbp(p.other)):"")+'"><span class="hbar-l">'+provName(p.name,p.ukprn)+'</span><span class="hbar-t"><span class="hbar-f" style="width:'+w+'%;background:'+af(0)+'"></span></span><span class="hbar-v">'+gbp(p.total)+'</span></div>';}).join("")+'</div>';}
+    var _agg={};FY.forEach(function(y){(PF.tv_providers[FB][y]||[]).forEach(function(p){var e=_agg[p.ukprn]=_agg[p.ukprn]||{name:p.name,uk:p.ukprn,yv:{}};e.name=p.name;e.uk=p.ukprn;e.yv[y]=p.total;});});
     var _top=Object.keys(_agg).map(function(k){return _agg[k];}).sort(function(a,b){return (b.yv[fly]||0)-(a.yv[fly]||0);}).slice(0,6);
-    lineChart(host.querySelector("#c-fund-provtrend"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:_top.map(function(pr,i){return {label:(pr.name.length>26?pr.name.slice(0,24)+"\u2026":pr.name),color:af(i%6),values:FY.map(function(y){return pr.yv[y]!=null?pr.yv[y]:null;})};})});
+    lineChart(host.querySelector("#c-fund-provtrend"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:_top.map(function(pr,i){return {label:provName(pr.name,pr.uk),color:af(i%6),values:FY.map(function(y){return pr.yv[y]!=null?pr.yv[y]:null;})};})});
   }
 }
 

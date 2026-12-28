@@ -127,3 +127,8 @@ html[data-theme="dark"] .aptip{background:#e8eef6;color:#0a1322;border-color:rgb
 .rcvda-ap .fbasis .fbasis-btn.is-active{background:var(--n-ink);color:var(--n-panel);border-color:var(--n-ink)}
 .rcvda-ap .fbasis .fbasis-btn:focus-visible{outline:2px solid var(--gl-link);outline-offset:1px}
 .rcvda-ap .fbasis .fbasis-note{font-size:11.5px;color:var(--n-muted);flex:1 1 220px;min-width:180px}
+.rcvda-ap .kpis+.grid,.rcvda-ap .grid+.maprow,.rcvda-ap .maprow+.grid,.rcvda-ap .maprow+.maprow{margin-top:18px}
+.rcvda-ap .hbars-wide{gap:9px}
+.rcvda-ap .hbars-wide .hbar{grid-template-columns:minmax(230px,2.3fr) 1fr 78px;gap:10px;align-items:start}
+.rcvda-ap .hbars-wide .hbar-l{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
+.rcvda-ap .hbars-wide .hbar-t{margin-top:3px}
