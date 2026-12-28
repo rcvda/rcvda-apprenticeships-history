@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 0.2.2
+National-HQ specialist providers flagged in the provider-funding section. Five Tees Valley-based providers that deliver UK-wide (Baltic Training Services, Kleek Apprenticeships, TICA, Medipro, Cipher Medical Consultancy) now carry a "UK-wide" tag in the provider ranking, a "National-HQ providers" KPI reports their combined funding and share (£21.0m, 37% of the Tees Valley total in 2024/25), and a "Tees Valley total" toggle switches the headline figure, trend and share between all providers and locally-rooted only (national-HQ specialists set aside) — locally-rooted Tees Valley funding sits at ~£35m, close to the area's population share. Surfaces that Tees Valley, Darlington especially, is a national hub for specialist-sector apprenticeship training.
+
 ## 0.2.1
 Provider-funding section polish: standardised the vertical spacing between the stacked panel groups to match the rest of the dashboard; widened the Tees Valley provider ranking so names show in full; and cleaned the display names across the ranking and the trend legend (dropped “Limited”/“Ltd”; Hartlepool College of Further Education → Hartlepool College; The Education Training Collective → ETC).
 
