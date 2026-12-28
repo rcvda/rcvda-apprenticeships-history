@@ -26,7 +26,9 @@ var MAPPLATE="#f3f5f8";
 var SRC_REG=[
   ["DfE Apprenticeships","https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"],
   ["DfE FE data library","https://www.gov.uk/government/statistical-data-sets/fe-data-library-apprenticeships"],
-  ["ONS Local Authority Districts","https://geoportal.statistics.gov.uk/datasets/ons::local-authority-districts-december-2024-boundaries-uk-bgc/about"]
+  ["ONS Local Authority Districts","https://geoportal.statistics.gov.uk/datasets/ons::local-authority-districts-december-2024-boundaries-uk-bgc/about"],
+  ["DfE/ESFA provider funding","https://www.gov.uk/guidance/19-funding-allocations"],
+  ["Ofsted FE & skills provider list","https://www.gov.uk/government/organisations/ofsted"]
 ];
 function linkSrc(s){for(var i=0;i<SRC_REG.length;i++){var n=SRC_REG[i][0],u=SRC_REG[i][1];if(u&&s.indexOf(n)>=0){s=s.split(n).join('<a href="'+u+'" target="_blank" rel="noopener">'+n+'</a>');}}return s;}
 
@@ -39,6 +41,7 @@ var VIC={
   landmark:'<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M4 11 12 4l8 7"/>',
   calendar:'<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
   "chevron-down":'<path d="m6 9 6 6 6-6"/>',
+  "pound-sterling":'<path d="M18 7c0-5.333-8-5.333-8 0"/><path d="M10 7v14"/><path d="M6 21h12"/><path d="M6 13h10"/>',
   database:'<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/>'
 };
 function vicon(n,sz){sz=sz||18;return '<svg class="vic" width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(VIC[n]||"")+'</svg>';}
@@ -59,6 +62,9 @@ function pctf(v){return v==null?"—":(Math.round(v*100)/100)+"%";}
 function hx(h){h=h.replace("#","");return[parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)];}
 function lerp(stops,t){t=Math.max(0,Math.min(1,t));var x=t*(stops.length-1),i=Math.min(stops.length-2,Math.floor(x)),f=x-i,a=hx(stops[i]),b=hx(stops[i+1]);return"rgb("+Math.round(a[0]+(b[0]-a[0])*f)+","+Math.round(a[1]+(b[1]-a[1])*f)+","+Math.round(a[2]+(b[2]-a[2])*f)+")";}
 function cntClause(num,den,unit,denunit){if(num==null)return "";var s=" · "+commas(num)+(unit?(" "+unit):"");if(den!=null)s+=" of "+commas(den)+(denunit?(" "+denunit):"");return s;}
+function gbp(v){if(v==null)return "—";var a=Math.abs(v);if(a>=1e9)return "£"+(Math.round(v/1e8)/10)+"bn";if(a>=1e6)return "£"+(Math.round(v/1e5)/10)+"m";if(a>=1e3)return "£"+Math.round(v/1e3)+"k";return "£"+Math.round(v);}
+function fcyl(y){return String(y).replace("-","/");}
+var FUNDSRC="DfE/ESFA provider funding (final funded values); provider region from the Ofsted FE & skills provider list";
 
 var TIP;
 function tipEl(){if(!TIP){TIP=document.createElement("div");TIP.className="aptip";document.body.appendChild(TIP);}return TIP;}
@@ -131,11 +137,11 @@ function groupedBar(host,o){
   legend(host,o.groups.map(function(g){return{label:g.label,color:g.color};}));
 }
 function lineChart(host,o){
-  var hid=hidOf(host),_bn={};BOR.forEach(function(b){_bn[NM[b]]=1;});_bn[NM[TV]]=1;
+  var hid=hidOf(host),_bn={};if(!o.noBorDim){BOR.forEach(function(b){_bn[NM[b]]=1;});_bn[NM[TV]]=1;}
   var vis=o.series.filter(function(se){return !hid[se.label];});
   var all=[];vis.forEach(function(se){all=all.concat(se.values.filter(function(x){return x!=null;}));});if(!all.length)all=[0];
   var lo=o.zero?0:Math.floor(Math.min.apply(null,all)),hi=Math.ceil(Math.max.apply(null,all));if(hi-lo<2){hi=lo+2;}
-  var s=newSvg(host),A=axes(s,host,lo,hi,function(v){return fmtK(v)+(o.pct?"%":"");},o.labels,false);
+  var s=newSvg(host),A=axes(s,host,lo,hi,(o.fmtAxis||function(v){return fmtK(v)+(o.pct?"%":"");}),o.labels,false);
   var xAt=function(i){return A.x0+(i/(o.labels.length-1))*A.pw;};
   if(o.markIdx!=null&&o.markIdx>=0){var mc=uiC(host);var mx=xAt(o.markIdx);s.appendChild(el("line",{x1:mx,y1:PADT,x2:mx,y2:A.y0,stroke:mc.muted,"stroke-width":1,"stroke-dasharray":"2 3","stroke-opacity":0.7}));
     var _ma=(o.markIdx>=o.labels.length-2)?"end":(o.markIdx<=1?"start":"middle");var ml=el("text",{x:mx,y:PADT-2,"text-anchor":_ma,fill:mc.muted,"font-size":8.5});ml.textContent=o.labels[o.markIdx];s.appendChild(ml);}
@@ -145,7 +151,7 @@ function lineChart(host,o){
     s.appendChild(el("path",{d:d,fill:"none",stroke:se.color,"stroke-width":se.dash?1.4:2,"stroke-dasharray":se.dash||"","stroke-linejoin":"round","stroke-opacity":op}));
     if(!se.dash)se.values.forEach(function(v,i){if(v==null)return;var x=xAt(i),y=A.yFor(v);var big=(i===o.markIdx);var ci=el("circle",{cx:x,cy:y,r:big?4:2.6,fill:se.color,"fill-opacity":op,stroke:big?"#fff":"none","stroke-width":big?1.4:0});
       var num=se.counts?se.counts[i]:null,den=se.dens?se.dens[i]:null;
-      hoverable(ci,host,"<b>"+se.label+"</b> "+o.labels[i]+": "+(o.pct?v+"%":commas(v))+cntClause(num,den,o.unit,o.denunit));s.appendChild(ci);});
+      hoverable(ci,host,"<b>"+se.label+"</b> "+o.labels[i]+": "+(o.fmtTip?o.fmtTip(v):(o.pct?v+"%":commas(v)))+cntClause(num,den,o.unit,o.denunit));s.appendChild(ci);});
   });
   var _x=o.series.filter(function(se){return !_bn[se.label];});
   if(_x.length)legend(host,_x.map(function(se){return{label:se.label,color:se.color};}));
@@ -229,6 +235,39 @@ function render(host,D,geo){
   var yoyTxt=yoy==null?"":(yoy>0?"+"+yoy+"% on "+prevY:(yoy+"% on "+prevY));
   var achR=D.context.achievement_rate&&D.context.achievement_rate[ENG];
   var achY=achR?Object.keys(achR).sort().pop():null;
+  var PF=D.provider_funding||null, FUND="";
+  var FB,FY,fly,fEng,fNE,fTV,fprovLatest;
+  if(PF){
+    FB=host._fbasis||PF.basis_default||"adjusted";
+    FY=PF.funding_years; fly=FY[FY.length-1];
+    var _fn=PF.national[FB]; fEng=_fn[ENG]; fNE=_fn[NE]; fTV=_fn[TV];
+    fprovLatest=(PF.tv_providers[FB][fly]||[]);
+    var engT=fEng[fly].total, neT=fNE[fly].total, tvT=fTV[fly].total;
+    var shEng=engT?Math.round(tvT/engT*1000)/10:null, shNE=neT?Math.round(tvT/neT*1000)/10:null;
+    var fcov=(PF.ofsted_match_pct&&PF.ofsted_match_pct[fly])||null;
+    FUND=
+     '<div class="band"><h3>'+vicon("pound-sterling")+'Where the money goes \u2014 provider funding</h3><div class="rule"></div></div>'+
+     '<p class="lede">Apprenticeship funding actually paid to training providers, '+fcyl(FY[0])+' onward (the levy era). This is <b>provider-based, not learner geography</b>: \u201cTees Valley\u201d and \u201cNorth East\u201d here mean providers <i>based</i> in that area, not apprenticeship money for residents there \u2014 a Teesside apprentice trained by a national provider counts under that provider, not here. England is the full national total. Early-year North East and Tees Valley figures are slight undercounts, as providers since closed or merged carry no region.</p>'+
+     '<div class="fbasis" role="group" aria-label="Funding basis">'+
+       '<span class="fbasis-lab">Classify providers by</span>'+
+       '<button type="button" class="fbasis-btn'+(FB==="registered"?" is-active":"")+'" data-fb="registered" aria-pressed="'+(FB==="registered")+'">Registered location</button>'+
+       '<button type="button" class="fbasis-btn'+(FB==="adjusted"?" is-active":"")+'" data-fb="adjusted" aria-pressed="'+(FB==="adjusted")+'">Local view</button>'+
+       '<span class="fbasis-note">'+(FB==="adjusted"?"TTE Training, Redcar &amp; Cleveland College and Cleveland Youth Association counted as Tees Valley":"Pure registered location (Ofsted list) \u2014 TTE Training sits in the North West")+'</span>'+
+     '</div>'+
+     '<div class="kpis">'+
+       kpi("England apprenticeship funding",gbp(engT),"paid to providers, "+fcyl(fly))+
+       kpi("North East",gbp(neT),"providers based in the region, "+fcyl(fly))+
+       kpi("Tees Valley",gbp(tvT),(shEng!=null?shEng+"% of England":"")+(shNE!=null?" \u00b7 "+shNE+"% of the North East":"")+" \u00b7 "+fcyl(fly))+
+       kpi("Tees Valley providers",commas(fprovLatest.length),"funded in "+fcyl(fly)+(fcov?(" \u00b7 "+fcov+"% region-matched"):""))+
+     '</div>'+
+     '<div class="grid">'+
+       panel("c-fund-trend","Apprenticeship funding over time","Money paid to Tees Valley and North East providers each year. England is the national total above.",FUNDSRC)+
+       panel("c-fund-share","Tees Valley\u2019s share of the pot","Tees Valley provider funding as a share of the North East and of England, over time.",FUNDSRC)+
+       panel("c-fund-levy","Levy vs non-levy over time (England)","The levy pot has grown as the old non-levy funding fell away \u2014 the shift onto the apprenticeship service.",FUNDSRC)+
+     '</div>'+
+     '<div class="maprow"><div class="panel wide"><h3>Tees Valley providers by funding, '+fcyl(fly)+'</h3><p class="sub">Apprenticeship money paid to each Tees Valley-based provider in '+fcyl(fly)+'. Levy and non-levy on hover.</p><div class="chart-host" id="c-fund-prov"></div><p class="src">Source: '+linkSrc(FUNDSRC)+'</p></div></div>'+
+     '<div class="grid"><div class="panel wide"><h3>Top Tees Valley providers over time</h3><p class="sub">How the largest Tees Valley providers\u2019 apprenticeship funding has moved, '+fcyl(FY[0])+' onward.</p><div class="chart-host" id="c-fund-provtrend"></div><p class="src">Source: '+linkSrc(FUNDSRC)+'</p></div></div>';
+  }
 
   host.innerHTML=
     (host.getAttribute("data-title")?'<h1>'+host.getAttribute("data-title")+'</h1>':'')+
@@ -281,7 +320,7 @@ function render(host,D,geo){
       '<div class="panel"><h3>By provider type (England), '+yl+'</h3><p class="sub">Who delivers apprenticeship training nationally \u2014 the main provider types by starts.</p><div class="chart-host" id="c-prov"></div><p class="src">Source: '+linkSrc(SRC)+'</p></div>'+
       panel("c-vac","Apprenticeship vacancies (England)","Vacancies and adverts posted on the national Find an apprenticeship service.",SRC)+
     '</div>'+
-    '<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-apprenticeships" target="_blank" rel="noopener">rcvda/tees-valley-apprenticeships</a> and refresh as new DfE releases are folded in. Underlying DfE data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0).</div></div>';
+    FUND+'<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-apprenticeships" target="_blank" rel="noopener">rcvda/tees-valley-apprenticeships</a> and refresh as new DfE releases are folded in. Underlying DfE data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0).</div></div>';
 
   barChart(host.querySelector("#c-starts"),{areas:BOR,val:hfield(D,"starts",yl,BOR),unit:"starts"});
   lineChart(host.querySelector("#c-trend"),{labels:TLAB,zero:true,unit:"starts",markIdx:TLAB.indexOf(yl),series:BORTV.map(function(a){
@@ -318,6 +357,25 @@ function render(host,D,geo){
   var vac=D.context.vacancies&&D.context.vacancies[ENG];
   if(vac){var vy=Object.keys(vac).sort();lineChart(host.querySelector("#c-vac"),{labels:vy,zero:true,series:[{label:"Adverts",color:af(3),values:vy.map(function(k){return vac[k].adverts;})},{label:"Vacancies",color:af(0),values:vy.map(function(k){return vac[k].vacancies;})}]});}
   else emptyPanel(host.querySelector("#c-vac"),"No data");
+  if(PF){
+    lineChart(host.querySelector("#c-fund-trend"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:[
+      {label:"Tees Valley",color:areaCol(TV),values:FY.map(function(y){return fTV[y].total;})},
+      {label:"North East",color:areaCol(NE),values:FY.map(function(y){return fNE[y].total;})}]});
+    lineChart(host.querySelector("#c-fund-share"),{labels:FY,pct:true,zero:true,noBorDim:true,series:[
+      {label:"% of England",color:af(0),values:FY.map(function(y){return fEng[y].total?Math.round(fTV[y].total/fEng[y].total*1000)/10:null;})},
+      {label:"% of North East",color:af(1),values:FY.map(function(y){return fNE[y].total?Math.round(fTV[y].total/fNE[y].total*1000)/10:null;})}]});
+    lineChart(host.querySelector("#c-fund-levy"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:[
+      {label:"Levy",color:af(0),values:FY.map(function(y){return fEng[y].levy;})},
+      {label:"Non-levy",color:af(1),values:FY.map(function(y){return fEng[y].nonlevy;})},
+      {label:"Other (legacy)",color:af(4),values:FY.map(function(y){return fEng[y].other;})}]});
+    var _ph=host.querySelector("#c-fund-prov");
+    if(_ph){var _mx=fprovLatest.length?fprovLatest[0].total:1;
+      _ph.innerHTML='<div class="hbars">'+fprovLatest.map(function(p){var w=_mx>0?Math.round(p.total/_mx*100):0;
+        return '<div class="hbar" title="Levy '+gbp(p.levy)+' \u00b7 Non-levy '+gbp(p.nonlevy)+(p.other?(" \u00b7 Other "+gbp(p.other)):"")+'"><span class="hbar-l">'+p.name+'</span><span class="hbar-t"><span class="hbar-f" style="width:'+w+'%;background:'+af(0)+'"></span></span><span class="hbar-v">'+gbp(p.total)+'</span></div>';}).join("")+'</div>';}
+    var _agg={};FY.forEach(function(y){(PF.tv_providers[FB][y]||[]).forEach(function(p){var e=_agg[p.ukprn]=_agg[p.ukprn]||{name:p.name,yv:{}};e.name=p.name;e.yv[y]=p.total;});});
+    var _top=Object.keys(_agg).map(function(k){return _agg[k];}).sort(function(a,b){return (b.yv[fly]||0)-(a.yv[fly]||0);}).slice(0,6);
+    lineChart(host.querySelector("#c-fund-provtrend"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:_top.map(function(pr,i){return {label:(pr.name.length>26?pr.name.slice(0,24)+"\u2026":pr.name),color:af(i%6),values:FY.map(function(y){return pr.yv[y]!=null?pr.yv[y]:null;})};})});
+  }
 }
 
 function boot(host){
@@ -329,6 +387,7 @@ function boot(host){
     if(yt){e.stopPropagation();var w=yt.closest(".yearsel-wrap");var open=w.classList.toggle("is-open");yt.setAttribute("aria-expanded",open?"true":"false");if(open){var a=w.querySelector(".yritem.is-active");if(a)a.scrollIntoView({block:"nearest"});}return;}
     var yi2=e.target.closest(".yritem");
     if(yi2){var yi=parseInt(yi2.getAttribute("data-y"),10);closeYear();if(!isNaN(yi)&&yi!==host._yr){host._yr=yi;if(host._redraw)host._redraw();}return;}
+    var fbb=e.target.closest(".fbasis-btn");if(fbb){var nb=fbb.getAttribute("data-fb");if(nb&&nb!==host._fbasis){host._fbasis=nb;if(host._redraw)host._redraw();}return;}
     var b=e.target.closest(".borkey .borchip");if(!b)return;var v=b.getAttribute("data-bor")||null;host._sel=(v&&host._sel!==v)?v:null;if(host._redraw)host._redraw();
   });
   document.addEventListener("click",function(e){var w=host.querySelector(".yearsel-wrap.is-open");if(w&&!w.contains(e.target))closeYear();});
@@ -336,6 +395,7 @@ function boot(host){
     var D=res[0],geo=res[1];
     if(host._sel===undefined)host._sel=null;
     if(host._yr===undefined)host._yr=null;
+    if(host._fbasis===undefined)host._fbasis=(D.provider_funding&&D.provider_funding.basis_default)||"adjusted";
     var draw=function(){render(host,D,geo);};
     draw();host._redraw=draw;
     var mo=new MutationObserver(function(){if(host._redraw)host._redraw();});

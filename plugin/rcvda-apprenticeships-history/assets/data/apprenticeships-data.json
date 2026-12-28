@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Apprenticeships in Tees Valley",
-  "generated": "2026-12-15",
+  "generated": "2026-12-28",
   "basis": "Learner residence (where the apprentice lives).",
   "rounding": "Counts rounded to the nearest 10 by DfE; totals of rounded parts may differ slightly from rounded totals.",
   "gss": {
@@ -80,13 +80,19 @@
    "headline": {
     "label": "DfE, Apprenticeships 2024/25 — headline full-year by level, levy, age, provider type (national/regional)",
     "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
+   },
+   "funding": {
+    "label": "DfE/ESFA final funded values to training providers 2017/18–2024/25 (apprenticeship levy and non-levy paid to providers), with Ofsted FE & skills provider list for region",
+    "url": "https://www.gov.uk/guidance/19-funding-allocations"
    }
   },
   "notes": [
    "Borough starts, achievements and participation by level, age and sex cover 2019/20 onward; before that, borough data is starts only.",
    "Ethnicity and sector subject area are a 2024/25 snapshot at borough level.",
    "Levy split, provider type and the achievement rate are published at England and North East level only.",
-   "The long starts trend is learner-residence based; 2010/11–2018/19 is from the FE data library series, 2019/20 onward from the full-year release."
+   "The long starts trend is learner-residence based; 2010/11–2018/19 is from the FE data library series, 2019/20 onward from the full-year release.",
+   "Provider funding is from the DfE/ESFA final funded values (apprenticeship money actually paid to each provider), 2017/18 onward — the levy era. It is provider-identity, not learner geography: Tees Valley and North East here mean providers based in that area, not apprenticeship money for residents there.",
+   "Provider region uses the Ofsted FE & skills provider list (registered location). The Local-view basis additionally counts TTE Training, Redcar & Cleveland College and Cleveland Youth Association as Tees Valley. Providers absent from the current list (closed/merged) carry no region, so early-year North East and Tees Valley totals are slight undercounts (see ofsted_match_pct)."
   ]
  },
  "starts_trend": {
@@ -1891,5 +1897,2954 @@
     }
    }
   }
+ },
+ "provider_funding": {
+  "funding_years": [
+   "2017-18",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25"
+  ],
+  "basis_default": "adjusted",
+  "national": {
+   "registered": {
+    "England": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1002396405,
+      "total": 1002396405
+     },
+     "2018-19": {
+      "levy": 961718276,
+      "nonlevy": 0,
+      "other": 730691854,
+      "total": 1692410130
+     },
+     "2019-20": {
+      "levy": 1186237667,
+      "nonlevy": 11564753,
+      "other": 625838483,
+      "total": 1823640903
+     },
+     "2020-21": {
+      "levy": 1300373481,
+      "nonlevy": 206538399,
+      "other": 390667725,
+      "total": 1897579605
+     },
+     "2021-22": {
+      "levy": 1513051546,
+      "nonlevy": 549227142,
+      "other": 159560210,
+      "total": 2221838898
+     },
+     "2022-23": {
+      "levy": 1640745679,
+      "nonlevy": 625256871,
+      "other": 57271072,
+      "total": 2323273622
+     },
+     "2023-24": {
+      "levy": 1817195948,
+      "nonlevy": 710821618,
+      "other": 23027976,
+      "total": 2551045542
+     },
+     "2024-25": {
+      "levy": 2038597512,
+      "nonlevy": 796494316,
+      "other": 7204197,
+      "total": 2842296024
+     }
+    },
+    "North East": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 54651230,
+      "total": 54651230
+     },
+     "2018-19": {
+      "levy": 42165891,
+      "nonlevy": 0,
+      "other": 42717605,
+      "total": 84883495
+     },
+     "2019-20": {
+      "levy": 56093880,
+      "nonlevy": 407081,
+      "other": 39671853,
+      "total": 96172813
+     },
+     "2020-21": {
+      "levy": 60997055,
+      "nonlevy": 13059697,
+      "other": 21685931,
+      "total": 95742683
+     },
+     "2021-22": {
+      "levy": 79502764,
+      "nonlevy": 38671065,
+      "other": 8206091,
+      "total": 126379921
+     },
+     "2022-23": {
+      "levy": 91812080,
+      "nonlevy": 43249985,
+      "other": 2705250,
+      "total": 137767315
+     },
+     "2023-24": {
+      "levy": 101027478,
+      "nonlevy": 48663682,
+      "other": 978878,
+      "total": 150670039
+     },
+     "2024-25": {
+      "levy": 108795769,
+      "nonlevy": 55598811,
+      "other": 239066,
+      "total": 164633647
+     }
+    },
+    "Tees Valley": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 16388124,
+      "total": 16388124
+     },
+     "2018-19": {
+      "levy": 11440788,
+      "nonlevy": 0,
+      "other": 14541002,
+      "total": 25981790
+     },
+     "2019-20": {
+      "levy": 13343893,
+      "nonlevy": 167893,
+      "other": 13871455,
+      "total": 27383241
+     },
+     "2020-21": {
+      "levy": 14388084,
+      "nonlevy": 5807844,
+      "other": 7831837,
+      "total": 28027765
+     },
+     "2021-22": {
+      "levy": 24517223,
+      "nonlevy": 16609147,
+      "other": 2581463,
+      "total": 43707833
+     },
+     "2022-23": {
+      "levy": 29425360,
+      "nonlevy": 18507642,
+      "other": 753350,
+      "total": 48686352
+     },
+     "2023-24": {
+      "levy": 30783181,
+      "nonlevy": 20180267,
+      "other": 257849,
+      "total": 51221298
+     },
+     "2024-25": {
+      "levy": 31770241,
+      "nonlevy": 22420145,
+      "other": 62567,
+      "total": 54252953
+     }
+    }
+   },
+   "adjusted": {
+    "England": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1002396405,
+      "total": 1002396405
+     },
+     "2018-19": {
+      "levy": 961718276,
+      "nonlevy": 0,
+      "other": 730691854,
+      "total": 1692410130
+     },
+     "2019-20": {
+      "levy": 1186237667,
+      "nonlevy": 11564753,
+      "other": 625838483,
+      "total": 1823640903
+     },
+     "2020-21": {
+      "levy": 1300373481,
+      "nonlevy": 206538399,
+      "other": 390667725,
+      "total": 1897579605
+     },
+     "2021-22": {
+      "levy": 1513051546,
+      "nonlevy": 549227142,
+      "other": 159560210,
+      "total": 2221838898
+     },
+     "2022-23": {
+      "levy": 1640745679,
+      "nonlevy": 625256871,
+      "other": 57271072,
+      "total": 2323273622
+     },
+     "2023-24": {
+      "levy": 1817195948,
+      "nonlevy": 710821618,
+      "other": 23027976,
+      "total": 2551045542
+     },
+     "2024-25": {
+      "levy": 2038597512,
+      "nonlevy": 796494316,
+      "other": 7204197,
+      "total": 2842296024
+     }
+    },
+    "North East": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 56003088,
+      "total": 56003088
+     },
+     "2018-19": {
+      "levy": 42990488,
+      "nonlevy": 0,
+      "other": 43205640,
+      "total": 86196128
+     },
+     "2019-20": {
+      "levy": 57344957,
+      "nonlevy": 407081,
+      "other": 39984929,
+      "total": 97736968
+     },
+     "2020-21": {
+      "levy": 62534237,
+      "nonlevy": 13085136,
+      "other": 21813382,
+      "total": 97432755
+     },
+     "2021-22": {
+      "levy": 80969051,
+      "nonlevy": 38678465,
+      "other": 8206091,
+      "total": 127853608
+     },
+     "2022-23": {
+      "levy": 93326533,
+      "nonlevy": 43266873,
+      "other": 2705250,
+      "total": 139298656
+     },
+     "2023-24": {
+      "levy": 102628226,
+      "nonlevy": 48706770,
+      "other": 974408,
+      "total": 152309404
+     },
+     "2024-25": {
+      "levy": 110582718,
+      "nonlevy": 55627798,
+      "other": 239066,
+      "total": 166449583
+     }
+    },
+    "Tees Valley": {
+     "2017-18": {
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 17739982,
+      "total": 17739982
+     },
+     "2018-19": {
+      "levy": 12265386,
+      "nonlevy": 0,
+      "other": 15029037,
+      "total": 27294422
+     },
+     "2019-20": {
+      "levy": 14594971,
+      "nonlevy": 167893,
+      "other": 14184532,
+      "total": 28947396
+     },
+     "2020-21": {
+      "levy": 15925267,
+      "nonlevy": 5833283,
+      "other": 7959288,
+      "total": 29717838
+     },
+     "2021-22": {
+      "levy": 25983510,
+      "nonlevy": 16616547,
+      "other": 2581463,
+      "total": 45181520
+     },
+     "2022-23": {
+      "levy": 30939813,
+      "nonlevy": 18524530,
+      "other": 753350,
+      "total": 50217694
+     },
+     "2023-24": {
+      "levy": 32383929,
+      "nonlevy": 20223356,
+      "other": 253379,
+      "total": 52860663
+     },
+     "2024-25": {
+      "levy": 33557190,
+      "nonlevy": 22449132,
+      "other": 62567,
+      "total": 56068889
+     }
+    }
+   }
+  },
+  "tv_providers": {
+   "registered": {
+    "2017-18": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 4617345,
+      "total": 4617345
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 3758657,
+      "total": 3758657
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 2427700,
+      "total": 2427700
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1781769,
+      "total": 1781769
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1699314,
+      "total": 1699314
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1105751,
+      "total": 1105751
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 315246,
+      "total": 315246
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 239736,
+      "total": 239736
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 203224,
+      "total": 203224
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 157253,
+      "total": 157253
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 50428,
+      "total": 50428
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 20595,
+      "total": 20595
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 11105,
+      "total": 11105
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2018-19": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 3043535,
+      "nonlevy": 0,
+      "other": 4284248,
+      "total": 7327784
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1358963,
+      "nonlevy": 0,
+      "other": 3027591,
+      "total": 4386554
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1420083,
+      "nonlevy": 0,
+      "other": 1340530,
+      "total": 2760613
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 686530,
+      "nonlevy": 0,
+      "other": 1925074,
+      "total": 2611605
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 2374822,
+      "nonlevy": 0,
+      "other": 100810,
+      "total": 2475631
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 189906,
+      "nonlevy": 0,
+      "other": 2254346,
+      "total": 2444252
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 922864,
+      "nonlevy": 0,
+      "other": 1330930,
+      "total": 2253794
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 328785,
+      "nonlevy": 0,
+      "other": 132181,
+      "total": 460966
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 165521,
+      "nonlevy": 0,
+      "other": 96754,
+      "total": 262274
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 249763,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 249763
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 188505,
+      "nonlevy": 0,
+      "other": 40580,
+      "total": 229085
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 203737,
+      "nonlevy": 0,
+      "other": 930,
+      "total": 204667
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 146601,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 146601
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 88767,
+      "nonlevy": 0,
+      "other": 7029,
+      "total": 95795
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 72407,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 72407
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2019-20": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 2686481,
+      "nonlevy": 6396,
+      "other": 3899191,
+      "total": 6592068
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1583114,
+      "nonlevy": 2588,
+      "other": 2925821,
+      "total": 4511523
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 3731626,
+      "nonlevy": 62562,
+      "other": 87888,
+      "total": 3882076
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1828959,
+      "nonlevy": 3685,
+      "other": 1159039,
+      "total": 2991683
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 919048,
+      "nonlevy": 0,
+      "other": 2044805,
+      "total": 2963853
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 959713,
+      "nonlevy": 8667,
+      "other": 1507626,
+      "total": 2476006
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 66375,
+      "nonlevy": 0,
+      "other": 2069567,
+      "total": 2135942
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 315967,
+      "nonlevy": 70684,
+      "other": 0,
+      "total": 386652
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 261213,
+      "nonlevy": 0,
+      "other": 116767,
+      "total": 377980
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 195786,
+      "nonlevy": 0,
+      "other": 60750,
+      "total": 256536
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 219883,
+      "nonlevy": 160,
+      "other": 0,
+      "total": 220043
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 191061,
+      "nonlevy": 1628,
+      "other": 0,
+      "total": 192689
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 138647,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 138647
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 136466,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 136466
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 80618,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 80618
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 28936,
+      "nonlevy": 11523,
+      "other": 0,
+      "total": 40459
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2020-21": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 2330029,
+      "nonlevy": 2583085,
+      "other": 1841823,
+      "total": 6754938
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 5268803,
+      "nonlevy": 330193,
+      "other": 53435,
+      "total": 5652430
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1367982,
+      "nonlevy": 670206,
+      "other": 2004558,
+      "total": 4042745
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1912516,
+      "nonlevy": 358930,
+      "other": 669675,
+      "total": 2941120
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 926825,
+      "nonlevy": 470000,
+      "other": 1208434,
+      "total": 2605259
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 754135,
+      "nonlevy": 422963,
+      "other": 787173,
+      "total": 1964271
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 87349,
+      "nonlevy": 575937,
+      "other": 1187155,
+      "total": 1850442
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 515101,
+      "nonlevy": 100526,
+      "other": 0,
+      "total": 615626
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 215815,
+      "nonlevy": 173575,
+      "other": 0,
+      "total": 389391
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 217303,
+      "nonlevy": 566,
+      "other": 37625,
+      "total": 255495
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 182892,
+      "nonlevy": 6200,
+      "other": 41958,
+      "total": 231050
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 167698,
+      "nonlevy": 51653,
+      "other": 0,
+      "total": 219350
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 150052,
+      "nonlevy": 35026,
+      "other": 0,
+      "total": 185077
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 119380,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 119380
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 100594,
+      "nonlevy": 17822,
+      "other": 0,
+      "total": 118415
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 71613,
+      "nonlevy": 11162,
+      "other": 0,
+      "total": 82775
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2021-22": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 4464585,
+      "nonlevy": 6715953,
+      "other": 341527,
+      "total": 11522065
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 7407392,
+      "nonlevy": 609711,
+      "other": 13890,
+      "total": 8030992
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 5416096,
+      "nonlevy": 143802,
+      "other": 0,
+      "total": 5559897
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1787244,
+      "nonlevy": 2147121,
+      "other": 697045,
+      "total": 4631409
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 2309352,
+      "nonlevy": 1034181,
+      "other": 268621,
+      "total": 3612154
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1003176,
+      "nonlevy": 1476873,
+      "other": 557196,
+      "total": 3037246
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 875935,
+      "nonlevy": 1448365,
+      "other": 353705,
+      "total": 2678005
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 70521,
+      "nonlevy": 2174814,
+      "other": 325770,
+      "total": 2571105
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 279658,
+      "nonlevy": 400313,
+      "other": 0,
+      "total": 679971
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 176835,
+      "nonlevy": 210350,
+      "other": 0,
+      "total": 387185
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 207559,
+      "nonlevy": 23096,
+      "other": 9194,
+      "total": 239850
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 114067,
+      "nonlevy": 110723,
+      "other": 0,
+      "total": 224790
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 184242,
+      "nonlevy": 18036,
+      "other": 14515,
+      "total": 216793
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 76890,
+      "nonlevy": 86651,
+      "other": 0,
+      "total": 163541
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 123301,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 123301
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 20370,
+      "nonlevy": 9158,
+      "other": 0,
+      "total": 29528
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2022-23": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 5558681,
+      "nonlevy": 7357254,
+      "other": 17817,
+      "total": 12933752
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 9967319,
+      "nonlevy": 926158,
+      "other": 0,
+      "total": 10893477
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 5079663,
+      "nonlevy": 65275,
+      "other": 0,
+      "total": 5144937
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 2441511,
+      "nonlevy": 2339724,
+      "other": 195983,
+      "total": 4977218
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 2815925,
+      "nonlevy": 1199459,
+      "other": 104360,
+      "total": 4119744
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1197968,
+      "nonlevy": 1828723,
+      "other": 203971,
+      "total": 3230661
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1121895,
+      "nonlevy": 1718818,
+      "other": 181478,
+      "total": 3022191
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 74775,
+      "nonlevy": 2309922,
+      "other": 48878,
+      "total": 2433575
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 297838,
+      "nonlevy": 358982,
+      "other": 0,
+      "total": 656821
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 198071,
+      "nonlevy": 218780,
+      "other": 0,
+      "total": 416851
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 128616,
+      "nonlevy": 114630,
+      "other": 0,
+      "total": 243246
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 217488,
+      "nonlevy": 16550,
+      "other": 470,
+      "total": 234507
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 181597,
+      "nonlevy": 18386,
+      "other": 393,
+      "total": 200376
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 113886,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 113886
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 23350,
+      "nonlevy": 32742,
+      "other": 0,
+      "total": 56092
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 6778,
+      "nonlevy": 2241,
+      "other": 0,
+      "total": 9019
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2023-24": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 6275350,
+      "nonlevy": 6840694,
+      "other": 0,
+      "total": 13116043
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 11349582,
+      "nonlevy": 1204717,
+      "other": 0,
+      "total": 12554300
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 3011199,
+      "nonlevy": 2636975,
+      "other": 31185,
+      "total": 5679358
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 3075110,
+      "nonlevy": 1434665,
+      "other": 44055,
+      "total": 4553830
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 70090,
+      "nonlevy": 3602430,
+      "other": 5234,
+      "total": 3677754
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1361410,
+      "nonlevy": 1661769,
+      "other": 101153,
+      "total": 3124333
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1265783,
+      "nonlevy": 1727149,
+      "other": 76222,
+      "total": 3069154
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 2909353,
+      "nonlevy": 123128,
+      "other": 0,
+      "total": 3032481
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 456128,
+      "nonlevy": 478584,
+      "other": 0,
+      "total": 934712
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 237775,
+      "nonlevy": 230400,
+      "other": 0,
+      "total": 468175
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 148459,
+      "nonlevy": 151515,
+      "other": 0,
+      "total": 299974
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 252047,
+      "nonlevy": 4553,
+      "other": 0,
+      "total": 256600
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 231182,
+      "nonlevy": 16045,
+      "other": 0,
+      "total": 247227
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 94730,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 94730
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 34480,
+      "nonlevy": 47100,
+      "other": 0,
+      "total": 81580
+     },
+     {
+      "ukprn": "10088339",
+      "name": "Cipher Medical Consultancy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 10503,
+      "nonlevy": 20544,
+      "other": 0,
+      "total": 31047
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10056731",
+      "name": "Eden Training Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2024-25": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 7297127,
+      "nonlevy": 6074981,
+      "other": 0,
+      "total": 13372107
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 11442199,
+      "nonlevy": 1295060,
+      "other": 0,
+      "total": 12737259
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 3225421,
+      "nonlevy": 3422075,
+      "other": 5200,
+      "total": 6652697
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 3533538,
+      "nonlevy": 1686098,
+      "other": 9978,
+      "total": 5229614
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 64773,
+      "nonlevy": 4981574,
+      "other": 3079,
+      "total": 5049425
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1650886,
+      "nonlevy": 1877635,
+      "other": 14715,
+      "total": 3543236
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1601689,
+      "nonlevy": 1909365,
+      "other": 29596,
+      "total": 3540650
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 694641,
+      "nonlevy": 641583,
+      "other": 0,
+      "total": 1336224
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 1173855,
+      "nonlevy": 61185,
+      "other": 0,
+      "total": 1235040
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 281813,
+      "nonlevy": 247524,
+      "other": 0,
+      "total": 529337
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 173892,
+      "nonlevy": 139336,
+      "other": 0,
+      "total": 313228
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 273863,
+      "nonlevy": 10635,
+      "other": 0,
+      "total": 284498
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 270809,
+      "nonlevy": 7200,
+      "other": 0,
+      "total": 278009
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 38147,
+      "nonlevy": 68698,
+      "other": 0,
+      "total": 106845
+     },
+     {
+      "ukprn": "10088339",
+      "name": "Cipher Medical Consultancy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 47586,
+      "nonlevy": -2803,
+      "other": 0,
+      "total": 44783
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10056731",
+      "name": "Eden Training Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10089530",
+      "name": "Triage Centrum Limited",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ]
+   },
+   "adjusted": {
+    "2017-18": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 4617345,
+      "total": 4617345
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 3758657,
+      "total": 3758657
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 2427700,
+      "total": 2427700
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1781769,
+      "total": 1781769
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1699314,
+      "total": 1699314
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 1105751,
+      "total": 1105751
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 611610,
+      "total": 611610
+     },
+     {
+      "ukprn": "10005414",
+      "name": "REDCAR & CLEVELAND COLLEGE",
+      "la": "Redcar and Cleveland",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 565117,
+      "total": 565117
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 315246,
+      "total": 315246
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 239736,
+      "total": 239736
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 203224,
+      "total": 203224
+     },
+     {
+      "ukprn": "10005775",
+      "name": "CLEVELAND YOUTH ASSOCIATION",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 175130,
+      "total": 175130
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 157253,
+      "total": 157253
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 50428,
+      "total": 50428
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 20595,
+      "total": 20595
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 11105,
+      "total": 11105
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2018-19": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 3043535,
+      "nonlevy": 0,
+      "other": 4284248,
+      "total": 7327784
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1358963,
+      "nonlevy": 0,
+      "other": 3027591,
+      "total": 4386554
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1420083,
+      "nonlevy": 0,
+      "other": 1340530,
+      "total": 2760613
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 686530,
+      "nonlevy": 0,
+      "other": 1925074,
+      "total": 2611605
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 2374822,
+      "nonlevy": 0,
+      "other": 100810,
+      "total": 2475631
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 189906,
+      "nonlevy": 0,
+      "other": 2254346,
+      "total": 2444252
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 922864,
+      "nonlevy": 0,
+      "other": 1330930,
+      "total": 2253794
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 824597,
+      "nonlevy": 0,
+      "other": 301639,
+      "total": 1126237
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 328785,
+      "nonlevy": 0,
+      "other": 132181,
+      "total": 460966
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 165521,
+      "nonlevy": 0,
+      "other": 96754,
+      "total": 262274
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 249763,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 249763
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 188505,
+      "nonlevy": 0,
+      "other": 40580,
+      "total": 229085
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 203737,
+      "nonlevy": 0,
+      "other": 930,
+      "total": 204667
+     },
+     {
+      "ukprn": "10005775",
+      "name": "CLEVELAND YOUTH ASSOCIATION",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 186396,
+      "total": 186396
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 146601,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 146601
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 88767,
+      "nonlevy": 0,
+      "other": 7029,
+      "total": 95795
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 72407,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 72407
+     },
+     {
+      "ukprn": "10005414",
+      "name": "REDCAR & CLEVELAND COLLEGE",
+      "la": "Redcar and Cleveland",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2019-20": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 2686481,
+      "nonlevy": 6396,
+      "other": 3899191,
+      "total": 6592068
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1583114,
+      "nonlevy": 2588,
+      "other": 2925821,
+      "total": 4511523
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 3731626,
+      "nonlevy": 62562,
+      "other": 87888,
+      "total": 3882076
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1828959,
+      "nonlevy": 3685,
+      "other": 1159039,
+      "total": 2991683
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 919048,
+      "nonlevy": 0,
+      "other": 2044805,
+      "total": 2963853
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 959713,
+      "nonlevy": 8667,
+      "other": 1507626,
+      "total": 2476006
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 66375,
+      "nonlevy": 0,
+      "other": 2069567,
+      "total": 2135942
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1251078,
+      "nonlevy": 0,
+      "other": 174431,
+      "total": 1425509
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 315967,
+      "nonlevy": 70684,
+      "other": 0,
+      "total": 386652
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 261213,
+      "nonlevy": 0,
+      "other": 116767,
+      "total": 377980
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 195786,
+      "nonlevy": 0,
+      "other": 60750,
+      "total": 256536
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 219883,
+      "nonlevy": 160,
+      "other": 0,
+      "total": 220043
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 191061,
+      "nonlevy": 1628,
+      "other": 0,
+      "total": 192689
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 138647,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 138647
+     },
+     {
+      "ukprn": "10005775",
+      "name": "CLEVELAND YOUTH ASSOCIATION",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 138645,
+      "total": 138645
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 136466,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 136466
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 80618,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 80618
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 28936,
+      "nonlevy": 11523,
+      "other": 0,
+      "total": 40459
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2020-21": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 2330029,
+      "nonlevy": 2583085,
+      "other": 1841823,
+      "total": 6754938
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 5268803,
+      "nonlevy": 330193,
+      "other": 53435,
+      "total": 5652430
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1367982,
+      "nonlevy": 670206,
+      "other": 2004558,
+      "total": 4042745
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 1912516,
+      "nonlevy": 358930,
+      "other": 669675,
+      "total": 2941120
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 926825,
+      "nonlevy": 470000,
+      "other": 1208434,
+      "total": 2605259
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 754135,
+      "nonlevy": 422963,
+      "other": 787173,
+      "total": 1964271
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 87349,
+      "nonlevy": 575937,
+      "other": 1187155,
+      "total": 1850442
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1537182,
+      "nonlevy": 6867,
+      "other": 12379,
+      "total": 1556429
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 515101,
+      "nonlevy": 100526,
+      "other": 0,
+      "total": 615626
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 215815,
+      "nonlevy": 173575,
+      "other": 0,
+      "total": 389391
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 217303,
+      "nonlevy": 566,
+      "other": 37625,
+      "total": 255495
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 182892,
+      "nonlevy": 6200,
+      "other": 41958,
+      "total": 231050
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 167698,
+      "nonlevy": 51653,
+      "other": 0,
+      "total": 219350
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 150052,
+      "nonlevy": 35026,
+      "other": 0,
+      "total": 185077
+     },
+     {
+      "ukprn": "10005775",
+      "name": "CLEVELAND YOUTH ASSOCIATION",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 18572,
+      "other": 115072,
+      "total": 133644
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 119380,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 119380
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 100594,
+      "nonlevy": 17822,
+      "other": 0,
+      "total": 118415
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 71613,
+      "nonlevy": 11162,
+      "other": 0,
+      "total": 82775
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2021-22": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 4464585,
+      "nonlevy": 6715953,
+      "other": 341527,
+      "total": 11522065
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 7407392,
+      "nonlevy": 609711,
+      "other": 13890,
+      "total": 8030992
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 5416096,
+      "nonlevy": 143802,
+      "other": 0,
+      "total": 5559897
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 1787244,
+      "nonlevy": 2147121,
+      "other": 697045,
+      "total": 4631409
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 2309352,
+      "nonlevy": 1034181,
+      "other": 268621,
+      "total": 3612154
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1003176,
+      "nonlevy": 1476873,
+      "other": 557196,
+      "total": 3037246
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 875935,
+      "nonlevy": 1448365,
+      "other": 353705,
+      "total": 2678005
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 70521,
+      "nonlevy": 2174814,
+      "other": 325770,
+      "total": 2571105
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1466287,
+      "nonlevy": 7400,
+      "other": 0,
+      "total": 1473687
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 279658,
+      "nonlevy": 400313,
+      "other": 0,
+      "total": 679971
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 176835,
+      "nonlevy": 210350,
+      "other": 0,
+      "total": 387185
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 207559,
+      "nonlevy": 23096,
+      "other": 9194,
+      "total": 239850
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 114067,
+      "nonlevy": 110723,
+      "other": 0,
+      "total": 224790
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 184242,
+      "nonlevy": 18036,
+      "other": 14515,
+      "total": 216793
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 76890,
+      "nonlevy": 86651,
+      "other": 0,
+      "total": 163541
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 123301,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 123301
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 20370,
+      "nonlevy": 9158,
+      "other": 0,
+      "total": 29528
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2022-23": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 5558681,
+      "nonlevy": 7357254,
+      "other": 17817,
+      "total": 12933752
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 9967319,
+      "nonlevy": 926158,
+      "other": 0,
+      "total": 10893477
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 5079663,
+      "nonlevy": 65275,
+      "other": 0,
+      "total": 5144937
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 2441511,
+      "nonlevy": 2339724,
+      "other": 195983,
+      "total": 4977218
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 2815925,
+      "nonlevy": 1199459,
+      "other": 104360,
+      "total": 4119744
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1197968,
+      "nonlevy": 1828723,
+      "other": 203971,
+      "total": 3230661
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1121895,
+      "nonlevy": 1718818,
+      "other": 181478,
+      "total": 3022191
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 74775,
+      "nonlevy": 2309922,
+      "other": 48878,
+      "total": 2433575
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1514453,
+      "nonlevy": 16888,
+      "other": 0,
+      "total": 1531341
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 297838,
+      "nonlevy": 358982,
+      "other": 0,
+      "total": 656821
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 198071,
+      "nonlevy": 218780,
+      "other": 0,
+      "total": 416851
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 128616,
+      "nonlevy": 114630,
+      "other": 0,
+      "total": 243246
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 217488,
+      "nonlevy": 16550,
+      "other": 470,
+      "total": 234507
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 181597,
+      "nonlevy": 18386,
+      "other": 393,
+      "total": 200376
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 113886,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 113886
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 23350,
+      "nonlevy": 32742,
+      "other": 0,
+      "total": 56092
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 6778,
+      "nonlevy": 2241,
+      "other": 0,
+      "total": 9019
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2023-24": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 6275350,
+      "nonlevy": 6840694,
+      "other": 0,
+      "total": 13116043
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 11349582,
+      "nonlevy": 1204717,
+      "other": 0,
+      "total": 12554300
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 3011199,
+      "nonlevy": 2636975,
+      "other": 31185,
+      "total": 5679358
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 3075110,
+      "nonlevy": 1434665,
+      "other": 44055,
+      "total": 4553830
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 70090,
+      "nonlevy": 3602430,
+      "other": 5234,
+      "total": 3677754
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1361410,
+      "nonlevy": 1661769,
+      "other": 101153,
+      "total": 3124333
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1265783,
+      "nonlevy": 1727149,
+      "other": 76222,
+      "total": 3069154
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 2909353,
+      "nonlevy": 123128,
+      "other": 0,
+      "total": 3032481
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1600328,
+      "nonlevy": 29286,
+      "other": 0,
+      "total": 1629614
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 456128,
+      "nonlevy": 478584,
+      "other": 0,
+      "total": 934712
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 237775,
+      "nonlevy": 230400,
+      "other": 0,
+      "total": 468175
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 148459,
+      "nonlevy": 151515,
+      "other": 0,
+      "total": 299974
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 252047,
+      "nonlevy": 4553,
+      "other": 0,
+      "total": 256600
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 231182,
+      "nonlevy": 16045,
+      "other": 0,
+      "total": 247227
+     },
+     {
+      "ukprn": "10005413",
+      "name": "Redcar and Cleveland Borough Council",
+      "la": "Redcar and Cleveland",
+      "levy": 94730,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 94730
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 34480,
+      "nonlevy": 47100,
+      "other": 0,
+      "total": 81580
+     },
+     {
+      "ukprn": "10088339",
+      "name": "Cipher Medical Consultancy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 10503,
+      "nonlevy": 20544,
+      "other": 0,
+      "total": 31047
+     },
+     {
+      "ukprn": "10005775",
+      "name": "CLEVELAND YOUTH ASSOCIATION",
+      "la": "Middlesbrough",
+      "levy": 419,
+      "nonlevy": 13803,
+      "other": -4470,
+      "total": 9752
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10002916",
+      "name": "Hartlepool Borough Council",
+      "la": "Hartlepool",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10056731",
+      "name": "Eden Training Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ],
+    "2024-25": [
+     {
+      "ukprn": "10019026",
+      "name": "Baltic Training Services Limited",
+      "la": "Darlington",
+      "levy": 7297127,
+      "nonlevy": 6074981,
+      "other": 0,
+      "total": 13372107
+     },
+     {
+      "ukprn": "10007161",
+      "name": "Teesside University",
+      "la": "Middlesbrough",
+      "levy": 11442199,
+      "nonlevy": 1295060,
+      "other": 0,
+      "total": 12737259
+     },
+     {
+      "ukprn": "10004344",
+      "name": "Middlesbrough College",
+      "la": "Middlesbrough",
+      "levy": 3225421,
+      "nonlevy": 3422075,
+      "other": 5200,
+      "total": 6652697
+     },
+     {
+      "ukprn": "10002917",
+      "name": "Hartlepool College of Further Education",
+      "la": "Hartlepool",
+      "levy": 3533538,
+      "nonlevy": 1686098,
+      "other": 9978,
+      "total": 5229614
+     },
+     {
+      "ukprn": "10005642",
+      "name": "Kleek Apprenticeships Limited",
+      "la": "Darlington",
+      "levy": 64773,
+      "nonlevy": 4981574,
+      "other": 3079,
+      "total": 5049425
+     },
+     {
+      "ukprn": "10006341",
+      "name": "The Education Training Collective",
+      "la": "Stockton-on-Tees",
+      "levy": 1650886,
+      "nonlevy": 1877635,
+      "other": 14715,
+      "total": 3543236
+     },
+     {
+      "ukprn": "10001850",
+      "name": "Darlington College",
+      "la": "Darlington",
+      "levy": 1601689,
+      "nonlevy": 1909365,
+      "other": 29596,
+      "total": 3540650
+     },
+     {
+      "ukprn": "10004589",
+      "name": "TTE Training Limited",
+      "la": "Middlesbrough",
+      "levy": 1786949,
+      "nonlevy": 28987,
+      "other": 0,
+      "total": 1815936
+     },
+     {
+      "ukprn": "10003345",
+      "name": "Thermal Insulation Contractors Association (TICA)",
+      "la": "Darlington",
+      "levy": 694641,
+      "nonlevy": 641583,
+      "other": 0,
+      "total": 1336224
+     },
+     {
+      "ukprn": "10023428",
+      "name": "Medipro Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 1173855,
+      "nonlevy": 61185,
+      "other": 0,
+      "total": 1235040
+     },
+     {
+      "ukprn": "10025700",
+      "name": "Vision Training (North East) Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 281813,
+      "nonlevy": 247524,
+      "other": 0,
+      "total": 529337
+     },
+     {
+      "ukprn": "10001848",
+      "name": "Darlington Borough Council",
+      "la": "Darlington",
+      "levy": 173892,
+      "nonlevy": 139336,
+      "other": 0,
+      "total": 313228
+     },
+     {
+      "ukprn": "10006337",
+      "name": "Stockton-on-Tees Borough Council",
+      "la": "Stockton-on-Tees",
+      "levy": 273863,
+      "nonlevy": 10635,
+      "other": 0,
+      "total": 284498
+     },
+     {
+      "ukprn": "10004343",
+      "name": "Middlesbrough Council",
+      "la": "Middlesbrough",
+      "levy": 270809,
+      "nonlevy": 7200,
+      "other": 0,
+      "total": 278009
+     },
+     {
+      "ukprn": "10001078",
+      "name": "Digital Telecoms Network Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 38147,
+      "nonlevy": 68698,
+      "other": 0,
+      "total": 106845
+     },
+     {
+      "ukprn": "10088339",
+      "name": "Cipher Medical Consultancy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 47586,
+      "nonlevy": -2803,
+      "other": 0,
+      "total": 44783
+     },
+     {
+      "ukprn": "10001503",
+      "name": "The Northern School of Art",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10056731",
+      "name": "Eden Training Academy Limited",
+      "la": "Stockton-on-Tees",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     },
+     {
+      "ukprn": "10089530",
+      "name": "Triage Centrum Limited",
+      "la": "Middlesbrough",
+      "levy": 0,
+      "nonlevy": 0,
+      "other": 0,
+      "total": 0
+     }
+    ]
+   }
+  },
+  "ofsted_match_pct": {
+   "2017-18": 79.6,
+   "2018-19": 82.6,
+   "2019-20": 88.0,
+   "2020-21": 90.6,
+   "2021-22": 92.7,
+   "2022-23": 96.0,
+   "2023-24": 98.6,
+   "2024-25": 99.2
+  },
+  "overrides": [
+   {
+    "ukprn": "10004589",
+    "region": "North East",
+    "la": "Middlesbrough"
+   },
+   {
+    "ukprn": "10005414",
+    "region": "North East",
+    "la": "Redcar and Cleveland"
+   },
+   {
+    "ukprn": "10005775",
+    "region": "North East",
+    "la": "Middlesbrough"
+   }
+  ]
  }
 }

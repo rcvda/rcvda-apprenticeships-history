@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.1.1
+Stable tag: 0.2.0
 License: MIT
 
 The long-view apprenticeships retrospective for the five Tees Valley authorities (2010/11 onward).
