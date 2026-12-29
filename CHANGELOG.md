@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 0.2.3
+Levy vs non-levy starts and the provider-type panel now compare England with the North East as percentages, with the underlying counts in the rollover. The four smallest provider types are combined in the chart and listed in the rollover. North East series use the DESIGN.md rust (#B7410E) in place of grey. The levy funding panel now shows levy as a share of provider funding for England and the North East, from 2018/19 (DfE's 2017/18 file leaves out levy payments). Restored readme.txt, emptied in error at 0.2.1.
+
 ## 0.2.2
 National-HQ specialist providers flagged in the provider-funding section. Five Tees Valley-based providers that deliver UK-wide (Baltic Training Services, Kleek Apprenticeships, TICA, Medipro, Cipher Medical Consultancy) now carry a "UK-wide" tag in the provider ranking, a "National-HQ providers" KPI reports their combined funding and share (£21.0m, 37% of the Tees Valley total in 2024/25), and a "Tees Valley total" toggle switches the headline figure, trend and share between all providers and locally-rooted only (national-HQ specialists set aside) — locally-rooted Tees Valley funding sits at ~£35m, close to the area's population share. Surfaces that Tees Valley, Darlington especially, is a national hub for specialist-sector apprenticeship training.
 
