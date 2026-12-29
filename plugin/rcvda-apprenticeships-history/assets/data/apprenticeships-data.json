@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Apprenticeships in Tees Valley",
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "basis": "Learner residence (where the apprentice lives).",
   "rounding": "Counts rounded to the nearest 10 by DfE; totals of rounded parts may differ slightly from rounded totals.",
   "gss": {
@@ -82,7 +82,7 @@
     "url": "https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"
    },
    "funding": {
-    "label": "DfE/ESFA final funded values to training providers 2017/18–2024/25 (apprenticeship levy and non-levy paid to providers), with Ofsted FE & skills provider list for region",
+    "label": "DfE/ESFA final funded values to training providers 2018/19–2024/25 (apprenticeship levy and non-levy paid to providers), with Ofsted FE & skills provider list for region",
     "url": "https://www.gov.uk/guidance/19-funding-allocations"
    }
   },
@@ -91,7 +91,7 @@
    "Ethnicity and sector subject area are a 2024/25 snapshot at borough level.",
    "Levy split, provider type and the achievement rate are published at England and North East level only.",
    "The long starts trend is learner-residence based; 2010/11–2018/19 is from the FE data library series, 2019/20 onward from the full-year release.",
-   "Provider funding is from the DfE/ESFA final funded values (apprenticeship money actually paid to each provider), 2017/18 onward — the levy era. It is provider-identity, not learner geography: Tees Valley and North East here mean providers based in that area, not apprenticeship money for residents there.",
+   "Provider funding is from the DfE/ESFA final funded values (apprenticeship money actually paid to each provider), 2018/19 onward. DfE's 2017/18 file leaves out levy payments, so that year is not comparable. 'nonlevy' covers both procured non-levy contracts and non-levy funding through the apprenticeship service; 'other' is carry-in from earlier starts. It is provider-identity, not learner geography: Tees Valley and North East here mean providers based in that area, not apprenticeship money for residents there.",
    "Provider region uses the Ofsted FE & skills provider list (registered location). The Local-view basis additionally counts TTE Training, Redcar & Cleveland College and Cleveland Youth Association as Tees Valley. Providers absent from the current list (closed/merged) carry no region, so early-year North East and Tees Valley totals are slight undercounts (see ofsted_match_pct)."
   ]
  },
@@ -1900,7 +1900,6 @@
  },
  "provider_funding": {
   "funding_years": [
-   "2017-18",
    "2018-19",
    "2019-20",
    "2020-21",
@@ -1913,304 +1912,268 @@
   "national": {
    "registered": {
     "England": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1002396405,
-      "total": 1002396405
-     },
      "2018-19": {
       "levy": 961718276,
-      "nonlevy": 0,
-      "other": 730691854,
+      "nonlevy": 413035096,
+      "other": 317656758,
       "total": 1692410130
      },
      "2019-20": {
       "levy": 1186237667,
-      "nonlevy": 11564753,
-      "other": 625838483,
+      "nonlevy": 560870297,
+      "other": 76532940,
       "total": 1823640903
      },
      "2020-21": {
       "levy": 1300373481,
-      "nonlevy": 206538399,
-      "other": 390667725,
+      "nonlevy": 567569148,
+      "other": 29636976,
       "total": 1897579605
      },
      "2021-22": {
       "levy": 1513051546,
-      "nonlevy": 549227142,
-      "other": 159560210,
+      "nonlevy": 698847559,
+      "other": 9939793,
       "total": 2221838898
      },
      "2022-23": {
       "levy": 1640745679,
-      "nonlevy": 625256871,
-      "other": 57271072,
+      "nonlevy": 679046013,
+      "other": 3481930,
       "total": 2323273622
      },
      "2023-24": {
       "levy": 1817195948,
-      "nonlevy": 710821618,
-      "other": 23027976,
+      "nonlevy": 732613018,
+      "other": 1236576,
       "total": 2551045542
      },
      "2024-25": {
       "levy": 2038597512,
-      "nonlevy": 796494316,
-      "other": 7204197,
+      "nonlevy": 803339451,
+      "other": 359061,
       "total": 2842296024
      }
     },
     "North East": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 54651230,
-      "total": 54651230
-     },
      "2018-19": {
       "levy": 42165891,
-      "nonlevy": 0,
-      "other": 42717605,
+      "nonlevy": 26241069,
+      "other": 16476536,
       "total": 84883495
      },
      "2019-20": {
       "levy": 56093880,
-      "nonlevy": 407081,
-      "other": 39671853,
+      "nonlevy": 36392552,
+      "other": 3686381,
       "total": 96172813
      },
      "2020-21": {
       "levy": 60997055,
-      "nonlevy": 13059697,
-      "other": 21685931,
+      "nonlevy": 33607773,
+      "other": 1137855,
       "total": 95742683
      },
      "2021-22": {
       "levy": 79502764,
-      "nonlevy": 38671065,
-      "other": 8206091,
+      "nonlevy": 46502332,
+      "other": 374825,
       "total": 126379921
      },
      "2022-23": {
       "levy": 91812080,
-      "nonlevy": 43249985,
-      "other": 2705250,
+      "nonlevy": 45892338,
+      "other": 62897,
       "total": 137767315
      },
      "2023-24": {
       "levy": 101027478,
-      "nonlevy": 48663682,
-      "other": 978878,
+      "nonlevy": 49625949,
+      "other": 16611,
       "total": 150670039
      },
      "2024-25": {
       "levy": 108795769,
-      "nonlevy": 55598811,
-      "other": 239066,
+      "nonlevy": 55833017,
+      "other": 4860,
       "total": 164633647
      }
     },
     "Tees Valley": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 16388124,
-      "total": 16388124
-     },
      "2018-19": {
       "levy": 11440788,
-      "nonlevy": 0,
-      "other": 14541002,
+      "nonlevy": 9922299,
+      "other": 4618703,
       "total": 25981790
      },
      "2019-20": {
       "levy": 13343893,
-      "nonlevy": 167893,
-      "other": 13871455,
+      "nonlevy": 13149961,
+      "other": 889387,
       "total": 27383241
      },
      "2020-21": {
       "levy": 14388084,
-      "nonlevy": 5807844,
-      "other": 7831837,
+      "nonlevy": 13411665,
+      "other": 228016,
       "total": 28027765
      },
      "2021-22": {
       "levy": 24517223,
-      "nonlevy": 16609147,
-      "other": 2581463,
+      "nonlevy": 19135931,
+      "other": 54679,
       "total": 43707833
      },
      "2022-23": {
       "levy": 29425360,
-      "nonlevy": 18507642,
-      "other": 753350,
+      "nonlevy": 19250455,
+      "other": 10537,
       "total": 48686352
      },
      "2023-24": {
       "levy": 30783181,
-      "nonlevy": 20180267,
-      "other": 257849,
+      "nonlevy": 20432225,
+      "other": 5891,
       "total": 51221298
      },
      "2024-25": {
       "levy": 31770241,
-      "nonlevy": 22420145,
-      "other": 62567,
+      "nonlevy": 22482712,
+      "other": 0,
       "total": 54252953
      }
     }
    },
    "adjusted": {
     "England": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1002396405,
-      "total": 1002396405
-     },
      "2018-19": {
       "levy": 961718276,
-      "nonlevy": 0,
-      "other": 730691854,
+      "nonlevy": 413035096,
+      "other": 317656758,
       "total": 1692410130
      },
      "2019-20": {
       "levy": 1186237667,
-      "nonlevy": 11564753,
-      "other": 625838483,
+      "nonlevy": 560870297,
+      "other": 76532940,
       "total": 1823640903
      },
      "2020-21": {
       "levy": 1300373481,
-      "nonlevy": 206538399,
-      "other": 390667725,
+      "nonlevy": 567569148,
+      "other": 29636976,
       "total": 1897579605
      },
      "2021-22": {
       "levy": 1513051546,
-      "nonlevy": 549227142,
-      "other": 159560210,
+      "nonlevy": 698847559,
+      "other": 9939793,
       "total": 2221838898
      },
      "2022-23": {
       "levy": 1640745679,
-      "nonlevy": 625256871,
-      "other": 57271072,
+      "nonlevy": 679046013,
+      "other": 3481930,
       "total": 2323273622
      },
      "2023-24": {
       "levy": 1817195948,
-      "nonlevy": 710821618,
-      "other": 23027976,
+      "nonlevy": 732613018,
+      "other": 1236576,
       "total": 2551045542
      },
      "2024-25": {
       "levy": 2038597512,
-      "nonlevy": 796494316,
-      "other": 7204197,
+      "nonlevy": 803339451,
+      "other": 359061,
       "total": 2842296024
      }
     },
     "North East": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 56003088,
-      "total": 56003088
-     },
      "2018-19": {
       "levy": 42990488,
-      "nonlevy": 0,
-      "other": 43205640,
+      "nonlevy": 26333724,
+      "other": 16871916,
       "total": 86196128
      },
      "2019-20": {
       "levy": 57344957,
-      "nonlevy": 407081,
-      "other": 39984929,
-      "total": 97736968
+      "nonlevy": 36512588,
+      "other": 3879422,
+      "total": 97736967
      },
      "2020-21": {
       "levy": 62534237,
-      "nonlevy": 13085136,
-      "other": 21813382,
+      "nonlevy": 33748283,
+      "other": 1150235,
       "total": 97432755
      },
      "2021-22": {
       "levy": 80969051,
-      "nonlevy": 38678465,
-      "other": 8206091,
+      "nonlevy": 46509732,
+      "other": 374825,
       "total": 127853608
      },
      "2022-23": {
       "levy": 93326533,
-      "nonlevy": 43266873,
-      "other": 2705250,
+      "nonlevy": 45909226,
+      "other": 62897,
       "total": 139298656
      },
      "2023-24": {
       "levy": 102628226,
-      "nonlevy": 48706770,
-      "other": 974408,
+      "nonlevy": 49664567,
+      "other": 16611,
       "total": 152309404
      },
      "2024-25": {
       "levy": 110582718,
-      "nonlevy": 55627798,
-      "other": 239066,
+      "nonlevy": 55862004,
+      "other": 4860,
       "total": 166449583
      }
     },
     "Tees Valley": {
-     "2017-18": {
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 17739982,
-      "total": 17739982
-     },
      "2018-19": {
       "levy": 12265386,
-      "nonlevy": 0,
-      "other": 15029037,
+      "nonlevy": 10014955,
+      "other": 5014082,
       "total": 27294422
      },
      "2019-20": {
       "levy": 14594971,
-      "nonlevy": 167893,
-      "other": 14184532,
+      "nonlevy": 13269997,
+      "other": 1082428,
       "total": 28947396
      },
      "2020-21": {
       "levy": 15925267,
-      "nonlevy": 5833283,
-      "other": 7959288,
+      "nonlevy": 13552175,
+      "other": 240396,
       "total": 29717838
      },
      "2021-22": {
       "levy": 25983510,
-      "nonlevy": 16616547,
-      "other": 2581463,
+      "nonlevy": 19143331,
+      "other": 54679,
       "total": 45181520
      },
      "2022-23": {
       "levy": 30939813,
-      "nonlevy": 18524530,
-      "other": 753350,
+      "nonlevy": 19267343,
+      "other": 10537,
       "total": 50217694
      },
      "2023-24": {
       "levy": 32383929,
-      "nonlevy": 20223356,
-      "other": 253379,
+      "nonlevy": 20470843,
+      "other": 5891,
       "total": 52860663
      },
      "2024-25": {
       "levy": 33557190,
-      "nonlevy": 22449132,
-      "other": 62567,
+      "nonlevy": 22511699,
+      "other": 0,
       "total": 56068889
      }
     }
@@ -2218,142 +2181,14 @@
   },
   "tv_providers": {
    "registered": {
-    "2017-18": [
-     {
-      "ukprn": "10019026",
-      "name": "Baltic Training Services Limited",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 4617345,
-      "total": 4617345
-     },
-     {
-      "ukprn": "10004344",
-      "name": "Middlesbrough College",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 3758657,
-      "total": 3758657
-     },
-     {
-      "ukprn": "10005642",
-      "name": "Kleek Apprenticeships Limited",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 2427700,
-      "total": 2427700
-     },
-     {
-      "ukprn": "10002917",
-      "name": "Hartlepool College of Further Education",
-      "la": "Hartlepool",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1781769,
-      "total": 1781769
-     },
-     {
-      "ukprn": "10006341",
-      "name": "The Education Training Collective",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1699314,
-      "total": 1699314
-     },
-     {
-      "ukprn": "10001850",
-      "name": "Darlington College",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1105751,
-      "total": 1105751
-     },
-     {
-      "ukprn": "10007161",
-      "name": "Teesside University",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 315246,
-      "total": 315246
-     },
-     {
-      "ukprn": "10006337",
-      "name": "Stockton-on-Tees Borough Council",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 239736,
-      "total": 239736
-     },
-     {
-      "ukprn": "10004343",
-      "name": "Middlesbrough Council",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 203224,
-      "total": 203224
-     },
-     {
-      "ukprn": "10001848",
-      "name": "Darlington Borough Council",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 157253,
-      "total": 157253
-     },
-     {
-      "ukprn": "10005413",
-      "name": "Redcar and Cleveland Borough Council",
-      "la": "Redcar and Cleveland",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 50428,
-      "total": 50428
-     },
-     {
-      "ukprn": "10001078",
-      "name": "Digital Telecoms Network Academy Limited",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 20595,
-      "total": 20595
-     },
-     {
-      "ukprn": "10002916",
-      "name": "Hartlepool Borough Council",
-      "la": "Hartlepool",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 11105,
-      "total": 11105
-     },
-     {
-      "ukprn": "10001503",
-      "name": "The Northern School of Art",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 0,
-      "total": 0
-     }
-    ],
     "2018-19": [
      {
       "ukprn": "10019026",
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 3043535,
-      "nonlevy": 0,
-      "other": 4284248,
+      "nonlevy": 3520193,
+      "other": 764055,
       "total": 7327784
      },
      {
@@ -2361,8 +2196,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1358963,
-      "nonlevy": 0,
-      "other": 3027591,
+      "nonlevy": 1795309,
+      "other": 1232282,
       "total": 4386554
      },
      {
@@ -2370,8 +2205,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1420083,
-      "nonlevy": 0,
-      "other": 1340530,
+      "nonlevy": 663742,
+      "other": 676788,
       "total": 2760613
      },
      {
@@ -2379,8 +2214,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 686530,
-      "nonlevy": 0,
-      "other": 1925074,
+      "nonlevy": 1292913,
+      "other": 632161,
       "total": 2611605
      },
      {
@@ -2397,8 +2232,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 189906,
-      "nonlevy": 0,
-      "other": 2254346,
+      "nonlevy": 1692349,
+      "other": 561997,
       "total": 2444252
      },
      {
@@ -2406,8 +2241,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 922864,
-      "nonlevy": 0,
-      "other": 1330930,
+      "nonlevy": 783188,
+      "other": 547742,
       "total": 2253794
      },
      {
@@ -2415,8 +2250,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 328785,
-      "nonlevy": 0,
-      "other": 132181,
+      "nonlevy": 113275,
+      "other": 18906,
       "total": 460966
      },
      {
@@ -2424,8 +2259,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 165521,
-      "nonlevy": 0,
-      "other": 96754,
+      "nonlevy": 54302,
+      "other": 42452,
       "total": 262274
      },
      {
@@ -2469,8 +2304,8 @@
       "name": "Digital Telecoms Network Academy Limited",
       "la": "Stockton-on-Tees",
       "levy": 88767,
-      "nonlevy": 0,
-      "other": 7029,
+      "nonlevy": 7029,
+      "other": 0,
       "total": 95795
      },
      {
@@ -2498,8 +2333,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 2686481,
-      "nonlevy": 6396,
-      "other": 3899191,
+      "nonlevy": 3904867,
+      "other": 720,
       "total": 6592068
      },
      {
@@ -2507,8 +2342,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1583114,
-      "nonlevy": 2588,
-      "other": 2925821,
+      "nonlevy": 2739398,
+      "other": 189011,
       "total": 4511523
      },
      {
@@ -2525,8 +2360,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1828959,
-      "nonlevy": 3685,
-      "other": 1159039,
+      "nonlevy": 965969,
+      "other": 196755,
       "total": 2991683
      },
      {
@@ -2534,8 +2369,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 919048,
-      "nonlevy": 0,
-      "other": 2044805,
+      "nonlevy": 1865469,
+      "other": 179336,
       "total": 2963853
      },
      {
@@ -2543,8 +2378,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 959713,
-      "nonlevy": 8667,
-      "other": 1507626,
+      "nonlevy": 1346044,
+      "other": 170249,
       "total": 2476006
      },
      {
@@ -2552,8 +2387,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 66375,
-      "nonlevy": 0,
-      "other": 2069567,
+      "nonlevy": 2012295,
+      "other": 57273,
       "total": 2135942
      },
      {
@@ -2570,8 +2405,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 261213,
-      "nonlevy": 0,
-      "other": 116767,
+      "nonlevy": 116767,
+      "other": 0,
       "total": 377980
      },
      {
@@ -2579,8 +2414,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 195786,
-      "nonlevy": 0,
-      "other": 60750,
+      "nonlevy": 52594,
+      "other": 8156,
       "total": 256536
      },
      {
@@ -2653,8 +2488,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 2330029,
-      "nonlevy": 2583085,
-      "other": 1841823,
+      "nonlevy": 4424908,
+      "other": 0,
       "total": 6754938
      },
      {
@@ -2671,8 +2506,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1367982,
-      "nonlevy": 670206,
-      "other": 2004558,
+      "nonlevy": 2654549,
+      "other": 20215,
       "total": 4042745
      },
      {
@@ -2680,8 +2515,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1912516,
-      "nonlevy": 358930,
-      "other": 669675,
+      "nonlevy": 992402,
+      "other": 36203,
       "total": 2941120
      },
      {
@@ -2689,8 +2524,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 926825,
-      "nonlevy": 470000,
-      "other": 1208434,
+      "nonlevy": 1633873,
+      "other": 44562,
       "total": 2605259
      },
      {
@@ -2698,8 +2533,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 754135,
-      "nonlevy": 422963,
-      "other": 787173,
+      "nonlevy": 1143481,
+      "other": 66656,
       "total": 1964271
      },
      {
@@ -2707,8 +2542,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 87349,
-      "nonlevy": 575937,
-      "other": 1187155,
+      "nonlevy": 1756147,
+      "other": 6946,
       "total": 1850442
      },
      {
@@ -2734,8 +2569,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 217303,
-      "nonlevy": 566,
-      "other": 37625,
+      "nonlevy": 38192,
+      "other": 0,
       "total": 255495
      },
      {
@@ -2743,8 +2578,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 182892,
-      "nonlevy": 6200,
-      "other": 41958,
+      "nonlevy": 48158,
+      "other": 0,
       "total": 231050
      },
      {
@@ -2808,8 +2643,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 4464585,
-      "nonlevy": 6715953,
-      "other": 341527,
+      "nonlevy": 7057480,
+      "other": 0,
       "total": 11522065
      },
      {
@@ -2835,8 +2670,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1787244,
-      "nonlevy": 2147121,
-      "other": 697045,
+      "nonlevy": 2841451,
+      "other": 2715,
       "total": 4631409
      },
      {
@@ -2844,8 +2679,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 2309352,
-      "nonlevy": 1034181,
-      "other": 268621,
+      "nonlevy": 1290382,
+      "other": 12420,
       "total": 3612154
      },
      {
@@ -2853,8 +2688,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1003176,
-      "nonlevy": 1476873,
-      "other": 557196,
+      "nonlevy": 2024836,
+      "other": 9233,
       "total": 3037246
      },
      {
@@ -2862,8 +2697,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 875935,
-      "nonlevy": 1448365,
-      "other": 353705,
+      "nonlevy": 1786607,
+      "other": 15463,
       "total": 2678005
      },
      {
@@ -2871,8 +2706,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 70521,
-      "nonlevy": 2174814,
-      "other": 325770,
+      "nonlevy": 2499626,
+      "other": 958,
       "total": 2571105
      },
      {
@@ -2898,8 +2733,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 207559,
-      "nonlevy": 23096,
-      "other": 9194,
+      "nonlevy": 32290,
+      "other": 0,
       "total": 239850
      },
      {
@@ -2916,8 +2751,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 184242,
-      "nonlevy": 18036,
-      "other": 14515,
+      "nonlevy": 32551,
+      "other": 0,
       "total": 216793
      },
      {
@@ -2963,8 +2798,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 5558681,
-      "nonlevy": 7357254,
-      "other": 17817,
+      "nonlevy": 7375071,
+      "other": 0,
       "total": 12933752
      },
      {
@@ -2990,8 +2825,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 2441511,
-      "nonlevy": 2339724,
-      "other": 195983,
+      "nonlevy": 2535707,
+      "other": 0,
       "total": 4977218
      },
      {
@@ -2999,8 +2834,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 2815925,
-      "nonlevy": 1199459,
-      "other": 104360,
+      "nonlevy": 1303818,
+      "other": 0,
       "total": 4119744
      },
      {
@@ -3008,8 +2843,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1197968,
-      "nonlevy": 1828723,
-      "other": 203971,
+      "nonlevy": 2029094,
+      "other": 3600,
       "total": 3230661
      },
      {
@@ -3017,8 +2852,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1121895,
-      "nonlevy": 1718818,
-      "other": 181478,
+      "nonlevy": 1893358,
+      "other": 6937,
       "total": 3022191
      },
      {
@@ -3026,8 +2861,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 74775,
-      "nonlevy": 2309922,
-      "other": 48878,
+      "nonlevy": 2358800,
+      "other": 0,
       "total": 2433575
      },
      {
@@ -3062,8 +2897,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 217488,
-      "nonlevy": 16550,
-      "other": 470,
+      "nonlevy": 17020,
+      "other": 0,
       "total": 234507
      },
      {
@@ -3071,8 +2906,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 181597,
-      "nonlevy": 18386,
-      "other": 393,
+      "nonlevy": 18779,
+      "other": 0,
       "total": 200376
      },
      {
@@ -3136,8 +2971,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 3011199,
-      "nonlevy": 2636975,
-      "other": 31185,
+      "nonlevy": 2668159,
+      "other": 0,
       "total": 5679358
      },
      {
@@ -3145,8 +2980,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 3075110,
-      "nonlevy": 1434665,
-      "other": 44055,
+      "nonlevy": 1478720,
+      "other": 0,
       "total": 4553830
      },
      {
@@ -3154,8 +2989,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 70090,
-      "nonlevy": 3602430,
-      "other": 5234,
+      "nonlevy": 3607664,
+      "other": 0,
       "total": 3677754
      },
      {
@@ -3163,8 +2998,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1361410,
-      "nonlevy": 1661769,
-      "other": 101153,
+      "nonlevy": 1757031,
+      "other": 5891,
       "total": 3124333
      },
      {
@@ -3172,8 +3007,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1265783,
-      "nonlevy": 1727149,
-      "other": 76222,
+      "nonlevy": 1803371,
+      "other": 0,
       "total": 3069154
      },
      {
@@ -3309,8 +3144,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 3225421,
-      "nonlevy": 3422075,
-      "other": 5200,
+      "nonlevy": 3427275,
+      "other": 0,
       "total": 6652697
      },
      {
@@ -3318,8 +3153,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 3533538,
-      "nonlevy": 1686098,
-      "other": 9978,
+      "nonlevy": 1696076,
+      "other": 0,
       "total": 5229614
      },
      {
@@ -3327,8 +3162,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 64773,
-      "nonlevy": 4981574,
-      "other": 3079,
+      "nonlevy": 4984652,
+      "other": 0,
       "total": 5049425
      },
      {
@@ -3336,8 +3171,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1650886,
-      "nonlevy": 1877635,
-      "other": 14715,
+      "nonlevy": 1892350,
+      "other": 0,
       "total": 3543236
      },
      {
@@ -3345,8 +3180,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1601689,
-      "nonlevy": 1909365,
-      "other": 29596,
+      "nonlevy": 1938961,
+      "other": 0,
       "total": 3540650
      },
      {
@@ -3451,169 +3286,14 @@
     ]
    },
    "adjusted": {
-    "2017-18": [
-     {
-      "ukprn": "10019026",
-      "name": "Baltic Training Services Limited",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 4617345,
-      "total": 4617345
-     },
-     {
-      "ukprn": "10004344",
-      "name": "Middlesbrough College",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 3758657,
-      "total": 3758657
-     },
-     {
-      "ukprn": "10005642",
-      "name": "Kleek Apprenticeships Limited",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 2427700,
-      "total": 2427700
-     },
-     {
-      "ukprn": "10002917",
-      "name": "Hartlepool College of Further Education",
-      "la": "Hartlepool",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1781769,
-      "total": 1781769
-     },
-     {
-      "ukprn": "10006341",
-      "name": "The Education Training Collective",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1699314,
-      "total": 1699314
-     },
-     {
-      "ukprn": "10001850",
-      "name": "Darlington College",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 1105751,
-      "total": 1105751
-     },
-     {
-      "ukprn": "10004589",
-      "name": "TTE Training Limited",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 611610,
-      "total": 611610
-     },
-     {
-      "ukprn": "10005414",
-      "name": "REDCAR & CLEVELAND COLLEGE",
-      "la": "Redcar and Cleveland",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 565117,
-      "total": 565117
-     },
-     {
-      "ukprn": "10007161",
-      "name": "Teesside University",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 315246,
-      "total": 315246
-     },
-     {
-      "ukprn": "10006337",
-      "name": "Stockton-on-Tees Borough Council",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 239736,
-      "total": 239736
-     },
-     {
-      "ukprn": "10004343",
-      "name": "Middlesbrough Council",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 203224,
-      "total": 203224
-     },
-     {
-      "ukprn": "10005775",
-      "name": "CLEVELAND YOUTH ASSOCIATION",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 175130,
-      "total": 175130
-     },
-     {
-      "ukprn": "10001848",
-      "name": "Darlington Borough Council",
-      "la": "Darlington",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 157253,
-      "total": 157253
-     },
-     {
-      "ukprn": "10005413",
-      "name": "Redcar and Cleveland Borough Council",
-      "la": "Redcar and Cleveland",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 50428,
-      "total": 50428
-     },
-     {
-      "ukprn": "10001078",
-      "name": "Digital Telecoms Network Academy Limited",
-      "la": "Stockton-on-Tees",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 20595,
-      "total": 20595
-     },
-     {
-      "ukprn": "10002916",
-      "name": "Hartlepool Borough Council",
-      "la": "Hartlepool",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 11105,
-      "total": 11105
-     },
-     {
-      "ukprn": "10001503",
-      "name": "The Northern School of Art",
-      "la": "Middlesbrough",
-      "levy": 0,
-      "nonlevy": 0,
-      "other": 0,
-      "total": 0
-     }
-    ],
     "2018-19": [
      {
       "ukprn": "10019026",
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 3043535,
-      "nonlevy": 0,
-      "other": 4284248,
+      "nonlevy": 3520193,
+      "other": 764055,
       "total": 7327784
      },
      {
@@ -3621,8 +3301,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1358963,
-      "nonlevy": 0,
-      "other": 3027591,
+      "nonlevy": 1795309,
+      "other": 1232282,
       "total": 4386554
      },
      {
@@ -3630,8 +3310,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1420083,
-      "nonlevy": 0,
-      "other": 1340530,
+      "nonlevy": 663742,
+      "other": 676788,
       "total": 2760613
      },
      {
@@ -3639,8 +3319,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 686530,
-      "nonlevy": 0,
-      "other": 1925074,
+      "nonlevy": 1292913,
+      "other": 632161,
       "total": 2611605
      },
      {
@@ -3657,8 +3337,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 189906,
-      "nonlevy": 0,
-      "other": 2254346,
+      "nonlevy": 1692349,
+      "other": 561997,
       "total": 2444252
      },
      {
@@ -3666,8 +3346,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 922864,
-      "nonlevy": 0,
-      "other": 1330930,
+      "nonlevy": 783188,
+      "other": 547742,
       "total": 2253794
      },
      {
@@ -3684,8 +3364,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 328785,
-      "nonlevy": 0,
-      "other": 132181,
+      "nonlevy": 113275,
+      "other": 18906,
       "total": 460966
      },
      {
@@ -3693,8 +3373,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 165521,
-      "nonlevy": 0,
-      "other": 96754,
+      "nonlevy": 54302,
+      "other": 42452,
       "total": 262274
      },
      {
@@ -3729,8 +3409,8 @@
       "name": "CLEVELAND YOUTH ASSOCIATION",
       "la": "Middlesbrough",
       "levy": 0,
-      "nonlevy": 0,
-      "other": 186396,
+      "nonlevy": 92656,
+      "other": 93740,
       "total": 186396
      },
      {
@@ -3747,8 +3427,8 @@
       "name": "Digital Telecoms Network Academy Limited",
       "la": "Stockton-on-Tees",
       "levy": 88767,
-      "nonlevy": 0,
-      "other": 7029,
+      "nonlevy": 7029,
+      "other": 0,
       "total": 95795
      },
      {
@@ -3785,8 +3465,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 2686481,
-      "nonlevy": 6396,
-      "other": 3899191,
+      "nonlevy": 3904867,
+      "other": 720,
       "total": 6592068
      },
      {
@@ -3794,8 +3474,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1583114,
-      "nonlevy": 2588,
-      "other": 2925821,
+      "nonlevy": 2739398,
+      "other": 189011,
       "total": 4511523
      },
      {
@@ -3812,8 +3492,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1828959,
-      "nonlevy": 3685,
-      "other": 1159039,
+      "nonlevy": 965969,
+      "other": 196755,
       "total": 2991683
      },
      {
@@ -3821,8 +3501,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 919048,
-      "nonlevy": 0,
-      "other": 2044805,
+      "nonlevy": 1865469,
+      "other": 179336,
       "total": 2963853
      },
      {
@@ -3830,8 +3510,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 959713,
-      "nonlevy": 8667,
-      "other": 1507626,
+      "nonlevy": 1346044,
+      "other": 170249,
       "total": 2476006
      },
      {
@@ -3839,8 +3519,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 66375,
-      "nonlevy": 0,
-      "other": 2069567,
+      "nonlevy": 2012295,
+      "other": 57273,
       "total": 2135942
      },
      {
@@ -3866,8 +3546,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 261213,
-      "nonlevy": 0,
-      "other": 116767,
+      "nonlevy": 116767,
+      "other": 0,
       "total": 377980
      },
      {
@@ -3875,8 +3555,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 195786,
-      "nonlevy": 0,
-      "other": 60750,
+      "nonlevy": 52594,
+      "other": 8156,
       "total": 256536
      },
      {
@@ -3911,8 +3591,8 @@
       "name": "CLEVELAND YOUTH ASSOCIATION",
       "la": "Middlesbrough",
       "levy": 0,
-      "nonlevy": 0,
-      "other": 138645,
+      "nonlevy": 120036,
+      "other": 18609,
       "total": 138645
      },
      {
@@ -3958,8 +3638,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 2330029,
-      "nonlevy": 2583085,
-      "other": 1841823,
+      "nonlevy": 4424908,
+      "other": 0,
       "total": 6754938
      },
      {
@@ -3976,8 +3656,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1367982,
-      "nonlevy": 670206,
-      "other": 2004558,
+      "nonlevy": 2654549,
+      "other": 20215,
       "total": 4042745
      },
      {
@@ -3985,8 +3665,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 1912516,
-      "nonlevy": 358930,
-      "other": 669675,
+      "nonlevy": 992402,
+      "other": 36203,
       "total": 2941120
      },
      {
@@ -3994,8 +3674,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 926825,
-      "nonlevy": 470000,
-      "other": 1208434,
+      "nonlevy": 1633873,
+      "other": 44562,
       "total": 2605259
      },
      {
@@ -4003,8 +3683,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 754135,
-      "nonlevy": 422963,
-      "other": 787173,
+      "nonlevy": 1143481,
+      "other": 66656,
       "total": 1964271
      },
      {
@@ -4012,8 +3692,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 87349,
-      "nonlevy": 575937,
-      "other": 1187155,
+      "nonlevy": 1756147,
+      "other": 6946,
       "total": 1850442
      },
      {
@@ -4048,8 +3728,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 217303,
-      "nonlevy": 566,
-      "other": 37625,
+      "nonlevy": 38192,
+      "other": 0,
       "total": 255495
      },
      {
@@ -4057,8 +3737,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 182892,
-      "nonlevy": 6200,
-      "other": 41958,
+      "nonlevy": 48158,
+      "other": 0,
       "total": 231050
      },
      {
@@ -4084,8 +3764,8 @@
       "name": "CLEVELAND YOUTH ASSOCIATION",
       "la": "Middlesbrough",
       "levy": 0,
-      "nonlevy": 18572,
-      "other": 115072,
+      "nonlevy": 133644,
+      "other": 0,
       "total": 133644
      },
      {
@@ -4131,8 +3811,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 4464585,
-      "nonlevy": 6715953,
-      "other": 341527,
+      "nonlevy": 7057480,
+      "other": 0,
       "total": 11522065
      },
      {
@@ -4158,8 +3838,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 1787244,
-      "nonlevy": 2147121,
-      "other": 697045,
+      "nonlevy": 2841451,
+      "other": 2715,
       "total": 4631409
      },
      {
@@ -4167,8 +3847,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 2309352,
-      "nonlevy": 1034181,
-      "other": 268621,
+      "nonlevy": 1290382,
+      "other": 12420,
       "total": 3612154
      },
      {
@@ -4176,8 +3856,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1003176,
-      "nonlevy": 1476873,
-      "other": 557196,
+      "nonlevy": 2024836,
+      "other": 9233,
       "total": 3037246
      },
      {
@@ -4185,8 +3865,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 875935,
-      "nonlevy": 1448365,
-      "other": 353705,
+      "nonlevy": 1786607,
+      "other": 15463,
       "total": 2678005
      },
      {
@@ -4194,8 +3874,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 70521,
-      "nonlevy": 2174814,
-      "other": 325770,
+      "nonlevy": 2499626,
+      "other": 958,
       "total": 2571105
      },
      {
@@ -4230,8 +3910,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 207559,
-      "nonlevy": 23096,
-      "other": 9194,
+      "nonlevy": 32290,
+      "other": 0,
       "total": 239850
      },
      {
@@ -4248,8 +3928,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 184242,
-      "nonlevy": 18036,
-      "other": 14515,
+      "nonlevy": 32551,
+      "other": 0,
       "total": 216793
      },
      {
@@ -4295,8 +3975,8 @@
       "name": "Baltic Training Services Limited",
       "la": "Darlington",
       "levy": 5558681,
-      "nonlevy": 7357254,
-      "other": 17817,
+      "nonlevy": 7375071,
+      "other": 0,
       "total": 12933752
      },
      {
@@ -4322,8 +4002,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 2441511,
-      "nonlevy": 2339724,
-      "other": 195983,
+      "nonlevy": 2535707,
+      "other": 0,
       "total": 4977218
      },
      {
@@ -4331,8 +4011,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 2815925,
-      "nonlevy": 1199459,
-      "other": 104360,
+      "nonlevy": 1303818,
+      "other": 0,
       "total": 4119744
      },
      {
@@ -4340,8 +4020,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1197968,
-      "nonlevy": 1828723,
-      "other": 203971,
+      "nonlevy": 2029094,
+      "other": 3600,
       "total": 3230661
      },
      {
@@ -4349,8 +4029,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1121895,
-      "nonlevy": 1718818,
-      "other": 181478,
+      "nonlevy": 1893358,
+      "other": 6937,
       "total": 3022191
      },
      {
@@ -4358,8 +4038,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 74775,
-      "nonlevy": 2309922,
-      "other": 48878,
+      "nonlevy": 2358800,
+      "other": 0,
       "total": 2433575
      },
      {
@@ -4403,8 +4083,8 @@
       "name": "Middlesbrough Council",
       "la": "Middlesbrough",
       "levy": 217488,
-      "nonlevy": 16550,
-      "other": 470,
+      "nonlevy": 17020,
+      "other": 0,
       "total": 234507
      },
      {
@@ -4412,8 +4092,8 @@
       "name": "Stockton-on-Tees Borough Council",
       "la": "Stockton-on-Tees",
       "levy": 181597,
-      "nonlevy": 18386,
-      "other": 393,
+      "nonlevy": 18779,
+      "other": 0,
       "total": 200376
      },
      {
@@ -4477,8 +4157,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 3011199,
-      "nonlevy": 2636975,
-      "other": 31185,
+      "nonlevy": 2668159,
+      "other": 0,
       "total": 5679358
      },
      {
@@ -4486,8 +4166,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 3075110,
-      "nonlevy": 1434665,
-      "other": 44055,
+      "nonlevy": 1478720,
+      "other": 0,
       "total": 4553830
      },
      {
@@ -4495,8 +4175,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 70090,
-      "nonlevy": 3602430,
-      "other": 5234,
+      "nonlevy": 3607664,
+      "other": 0,
       "total": 3677754
      },
      {
@@ -4504,8 +4184,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1361410,
-      "nonlevy": 1661769,
-      "other": 101153,
+      "nonlevy": 1757031,
+      "other": 5891,
       "total": 3124333
      },
      {
@@ -4513,8 +4193,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1265783,
-      "nonlevy": 1727149,
-      "other": 76222,
+      "nonlevy": 1803371,
+      "other": 0,
       "total": 3069154
      },
      {
@@ -4612,8 +4292,8 @@
       "name": "CLEVELAND YOUTH ASSOCIATION",
       "la": "Middlesbrough",
       "levy": 419,
-      "nonlevy": 13803,
-      "other": -4470,
+      "nonlevy": 9332,
+      "other": 0,
       "total": 9752
      },
      {
@@ -4668,8 +4348,8 @@
       "name": "Middlesbrough College",
       "la": "Middlesbrough",
       "levy": 3225421,
-      "nonlevy": 3422075,
-      "other": 5200,
+      "nonlevy": 3427275,
+      "other": 0,
       "total": 6652697
      },
      {
@@ -4677,8 +4357,8 @@
       "name": "Hartlepool College of Further Education",
       "la": "Hartlepool",
       "levy": 3533538,
-      "nonlevy": 1686098,
-      "other": 9978,
+      "nonlevy": 1696076,
+      "other": 0,
       "total": 5229614
      },
      {
@@ -4686,8 +4366,8 @@
       "name": "Kleek Apprenticeships Limited",
       "la": "Darlington",
       "levy": 64773,
-      "nonlevy": 4981574,
-      "other": 3079,
+      "nonlevy": 4984652,
+      "other": 0,
       "total": 5049425
      },
      {
@@ -4695,8 +4375,8 @@
       "name": "The Education Training Collective",
       "la": "Stockton-on-Tees",
       "levy": 1650886,
-      "nonlevy": 1877635,
-      "other": 14715,
+      "nonlevy": 1892350,
+      "other": 0,
       "total": 3543236
      },
      {
@@ -4704,8 +4384,8 @@
       "name": "Darlington College",
       "la": "Darlington",
       "levy": 1601689,
-      "nonlevy": 1909365,
-      "other": 29596,
+      "nonlevy": 1938961,
+      "other": 0,
       "total": 3540650
      },
      {
@@ -4827,7 +4507,6 @@
    "10088339"
   ],
   "ofsted_match_pct": {
-   "2017-18": 79.6,
    "2018-19": 82.6,
    "2019-20": 88.0,
    "2020-21": 90.6,

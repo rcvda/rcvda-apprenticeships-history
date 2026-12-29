@@ -262,7 +262,7 @@ function render(host,D,geo){
     var fcov=(PF.ofsted_match_pct&&PF.ofsted_match_pct[fly])||null;
     FUND=
      '<div class="band"><h3>'+vicon("pound-sterling")+'Where the money goes \u2014 provider funding</h3><div class="rule"></div></div>'+
-     '<p class="lede">Apprenticeship funding actually paid to training providers, '+fcyl(FY[0])+' onward (the levy era). This is <b>provider-based, not learner geography</b>: \u201cTees Valley\u201d and \u201cNorth East\u201d here mean providers <i>based</i> in that area, not apprenticeship money for residents there \u2014 a Teesside apprentice trained by a national provider counts under that provider, not here. England is the full national total. Early-year North East and Tees Valley figures are slight undercounts, as providers since closed or merged carry no region.</p>'+
+     '<p class="lede">Apprenticeship funding actually paid to training providers, '+fcyl(FY[0])+' onward. The series starts there because DfE\u2019s 2017/18 file leaves out levy payments. This is <b>provider-based, not learner geography</b>: \u201cTees Valley\u201d and \u201cNorth East\u201d here mean providers <i>based</i> in that area, not apprenticeship money for residents there \u2014 a Teesside apprentice trained by a national provider counts under that provider, not here. England is the full national total. Early-year North East and Tees Valley figures are slight undercounts, as providers since closed or merged carry no region.</p>'+
      '<div class="fbasis" role="group" aria-label="Funding basis">'+
        '<span class="fbasis-lab">Classify providers by</span>'+
        '<button type="button" class="fbasis-btn'+(FB==="registered"?" is-active":"")+'" data-fb="registered" aria-pressed="'+(FB==="registered")+'">Registered location</button>'+
@@ -285,7 +285,7 @@ function render(host,D,geo){
      '<div class="grid">'+
        panel("c-fund-trend","Apprenticeship funding over time","Money paid to Tees Valley and North East providers each year. England is the national total above.",FUNDSRC)+
        panel("c-fund-share","Tees Valley\u2019s share of the pot","Tees Valley provider funding as a share of the North East and of England, over time.",FUNDSRC)+
-       panel("c-fund-levy","Levy share of apprenticeship funding (England and North East)","The share of provider funding paid through the levy. The rest is non-levy funding, including apprentices carried over from earlier years. The line begins in 2018/19 because DfE\u2019s 2017/18 file leaves out levy payments.",FUNDSRC)+
+       panel("c-fund-levy","Levy share of apprenticeship funding (England and North East)","The share of provider funding paid through the levy. The rest is non-levy funding, including apprentices carried over from earlier years.",FUNDSRC)+
      '</div>'+
      '<div class="maprow"><div class="panel wide"><h3>Tees Valley providers by funding, '+fcyl(fly)+'</h3><p class="sub">Apprenticeship money paid to each Tees Valley-based provider in '+fcyl(fly)+'. Levy and non-levy on hover.</p><div class="chart-host" id="c-fund-prov"></div><p class="src">Source: '+linkSrc(FUNDSRC)+'</p></div></div>'+
      '<div class="grid"><div class="panel wide"><h3>Top Tees Valley providers over time</h3><p class="sub">How the largest Tees Valley providers\u2019 apprenticeship funding has moved, '+fcyl(FY[0])+' onward.</p><div class="chart-host" id="c-fund-provtrend"></div><p class="src">Source: '+linkSrc(FUNDSRC)+'</p></div></div>';
@@ -400,7 +400,7 @@ function render(host,D,geo){
     var _ph=host.querySelector("#c-fund-prov");
     if(_ph){var _mx=fprovLatest.length?fprovLatest[0].total:1;
       _ph.innerHTML='<div class="hbars hbars-wide">'+fprovLatest.map(function(p){var w=_mx>0?Math.round(p.total/_mx*100):0;
-        return '<div class="hbar" title="Levy '+gbp(p.levy)+' \u00b7 Non-levy '+gbp(p.nonlevy)+(p.other?(" \u00b7 Other "+gbp(p.other)):"")+'"><span class="hbar-l">'+provName(p.name,p.ukprn)+(isNat(p.ukprn)?' <span class="prov-tag">'+NATTAG+'</span>':'')+'</span><span class="hbar-t"><span class="hbar-f" style="width:'+w+'%;background:'+af(0)+'"></span></span><span class="hbar-v">'+gbp(p.total)+'</span></div>';}).join("")+'</div>';}
+        return '<div class="hbar" title="Levy '+gbp(p.levy)+' \u00b7 Non-levy '+gbp(p.nonlevy)+(p.other?(" \u00b7 Carry-in "+gbp(p.other)):"")+'"><span class="hbar-l">'+provName(p.name,p.ukprn)+(isNat(p.ukprn)?' <span class="prov-tag">'+NATTAG+'</span>':'')+'</span><span class="hbar-t"><span class="hbar-f" style="width:'+w+'%;background:'+af(0)+'"></span></span><span class="hbar-v">'+gbp(p.total)+'</span></div>';}).join("")+'</div>';}
     var _agg={};FY.forEach(function(y){(PF.tv_providers[FB][y]||[]).forEach(function(p){var e=_agg[p.ukprn]=_agg[p.ukprn]||{name:p.name,uk:p.ukprn,yv:{}};e.name=p.name;e.uk=p.ukprn;e.yv[y]=p.total;});});
     var _top=Object.keys(_agg).map(function(k){return _agg[k];}).sort(function(a,b){return (b.yv[fly]||0)-(a.yv[fly]||0);}).slice(0,6);
     lineChart(host.querySelector("#c-fund-provtrend"),{labels:FY,zero:true,noBorDim:true,fmtAxis:gbp,fmtTip:gbp,series:_top.map(function(pr,i){return {label:provName(pr.name,pr.uk),color:af(i%6),values:FY.map(function(y){return pr.yv[y]!=null?pr.yv[y]:null;})};})});

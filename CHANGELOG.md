@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 0.2.5
+Provider-funding series now starts in 2018/19, because DfE's 2017/18 file leaves out levy payments and is not comparable. Procured non-levy contracts are counted as non-levy, not other; totals are unchanged.
+
 ## 0.2.4
 Starts by sex now lists female first and uses dark blue and turquoise in place of dark blue and dark pink. Ethnic group labels follow the GOV.UK style, from the shared data feed.
 
