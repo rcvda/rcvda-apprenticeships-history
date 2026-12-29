@@ -1864,36 +1864,32 @@
   "vacancies": {
    "England": {
     "2018/19": {
-     "vacancies": 303440,
-     "adverts": 222890
+     "vacancies": 151720,
+     "adverts": 111440
     },
     "2019/20": {
-     "vacancies": 197070,
-     "adverts": 132010
+     "vacancies": 98530,
+     "adverts": 66000
     },
     "2020/21": {
-     "vacancies": 268930,
-     "adverts": 181830
+     "vacancies": 134460,
+     "adverts": 90910
     },
     "2021/22": {
-     "vacancies": 378850,
-     "adverts": 249010
+     "vacancies": 189430,
+     "adverts": 124510
     },
     "2022/23": {
-     "vacancies": 297450,
-     "adverts": 181110
+     "vacancies": 148720,
+     "adverts": 90550
     },
     "2023/24": {
-     "vacancies": 211780,
-     "adverts": 133110
+     "vacancies": 105890,
+     "adverts": 66550
     },
     "2024/25": {
-     "vacancies": 195440,
-     "adverts": 115640
-    },
-    "2025/26": {
-     "vacancies": 32650,
-     "adverts": 23730
+     "vacancies": 97720,
+     "adverts": 57820
     }
    }
   }

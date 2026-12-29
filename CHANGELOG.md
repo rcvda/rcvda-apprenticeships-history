@@ -1,5 +1,10 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 0.2.8
+Apprenticeship vacancies (England) corrected: every year was shown at double its true value, because the yearly total was added to the 12 months. 2025/26 is left out until the year is complete.
+
+Source lines and charts start at the same height across each row of panels, including where one source runs to two lines.
+
 ## 0.2.7
 Live adverts panel now states how many more adverts NHS Jobs and Civil Service Jobs list in Tees Valley. These are counted separately and are not in the bars.
 

@@ -357,7 +357,7 @@ function render(host,D,geo){
       panel("c-levy","Levy vs non-levy starts (England and North East), "+yl,"Since 2017 larger employers fund apprenticeships through the apprenticeship levy. Share of starts in each area.",SRC)+
       '<div class="panel"><h3>By provider type (England and North East), '+yl+'</h3><p class="sub">Who delivers apprenticeship training \u2014 each provider type\u2019s share of starts.</p><div class="chart-host" id="c-prov"></div><p class="src">Source: '+linkSrc(SRC)+'</p></div>'+
       (LV0?panel("c-livevac","Live apprenticeship adverts, "+LV0.date,commas(LV0.tv)+" adverts open across Tees Valley. Bars show adverts per 100,000 working-age residents. England leaves out "+commas(LV0.nat)+" adverts with no fixed workplace."+LV0.extra,"Find an apprenticeship, counted weekly by RCVDA; population from DfE Apprenticeships"):"")+
-      panel("c-vac","Apprenticeship vacancies (England)","Vacancies and adverts posted on the national Find an apprenticeship service.",SRC)+
+      panel("c-vac","Apprenticeship vacancies (England)","Vacancies and adverts posted on the national Find an apprenticeship service. Complete academic years only.",SRC)+
     '</div>'+
     FUND+'<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-apprenticeships" target="_blank" rel="noopener">rcvda/tees-valley-apprenticeships</a> and refresh as new DfE releases are folded in. Underlying DfE data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0).</div></div>';
 

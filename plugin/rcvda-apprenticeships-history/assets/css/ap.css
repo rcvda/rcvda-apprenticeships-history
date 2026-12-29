@@ -133,3 +133,9 @@ html[data-theme="dark"] .aptip{background:#e8eef6;color:#0a1322;border-color:rgb
 .rcvda-ap .hbars-wide .hbar-l{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.3}
 .rcvda-ap .hbars-wide .hbar-t{margin-top:3px}
 .rcvda-ap .prov-tag{display:inline-block;font-size:10px;font-weight:700;line-height:1;padding:2px 6px;border-radius:6px;margin-left:6px;background:var(--n-ink);color:var(--n-panel);vertical-align:middle;letter-spacing:.02em;white-space:nowrap}
+@supports (grid-template-rows:subgrid){
+.rcvda-ap .grid{row-gap:0;margin-bottom:-14px}
+.rcvda-ap .grid>.panel:not(.wide){display:grid;grid-row:span 5;grid-template-rows:subgrid;grid-template-columns:minmax(0,1fr);margin-bottom:14px}
+.rcvda-ap .grid>.panel:not(.wide) .chart-host{margin-top:0}
+.rcvda-ap .grid>.panel:not(.wide)>.src{grid-row:5}
+}
