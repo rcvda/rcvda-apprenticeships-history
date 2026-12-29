@@ -235,7 +235,10 @@ function vacStats(V,D){
     if(a===ENG&&n!=null)n-=L.national_adverts||0;
     o.num[a]=n;o.den[a]=p;o.val[a]=(n==null||!p)?null:Math.round(n/p*1e6)/10;});
   o.date=new Date(L.date+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
-  o.tv=L.areas[TV].adverts;o.nat=L.national_adverts||0;return o;}
+  o.tv=L.areas[TV].adverts;o.nat=L.national_adverts||0;
+  var ex=L.additional||{},nm=Object.keys(ex).filter(function(k){return ex[k]&&ex[k].areas&&ex[k].areas[TV];});
+  o.extra=nm.length?" Not in the bars: "+nm.map(function(k){return commas(ex[k].areas[TV].adverts)+" on "+k;}).join(" and ")+" in Tees Valley.":"";
+  return o;}
 
 function render(host,D,geo){
   var LV0=vacStats(host._vac,D);
@@ -353,7 +356,7 @@ function render(host,D,geo){
       panel("c-ach","Achievement rate over time (England)","The share of apprentices who complete. Published nationally, not by borough.",SRC)+
       panel("c-levy","Levy vs non-levy starts (England and North East), "+yl,"Since 2017 larger employers fund apprenticeships through the apprenticeship levy. Share of starts in each area.",SRC)+
       '<div class="panel"><h3>By provider type (England and North East), '+yl+'</h3><p class="sub">Who delivers apprenticeship training \u2014 each provider type\u2019s share of starts.</p><div class="chart-host" id="c-prov"></div><p class="src">Source: '+linkSrc(SRC)+'</p></div>'+
-      (LV0?panel("c-livevac","Live apprenticeship adverts, "+LV0.date,commas(LV0.tv)+" adverts open across Tees Valley. Bars show adverts per 100,000 working-age residents. England leaves out "+commas(LV0.nat)+" adverts with no fixed workplace.","Find an apprenticeship, counted weekly by RCVDA; population from DfE Apprenticeships"):"")+
+      (LV0?panel("c-livevac","Live apprenticeship adverts, "+LV0.date,commas(LV0.tv)+" adverts open across Tees Valley. Bars show adverts per 100,000 working-age residents. England leaves out "+commas(LV0.nat)+" adverts with no fixed workplace."+LV0.extra,"Find an apprenticeship, counted weekly by RCVDA; population from DfE Apprenticeships"):"")+
       panel("c-vac","Apprenticeship vacancies (England)","Vacancies and adverts posted on the national Find an apprenticeship service.",SRC)+
     '</div>'+
     FUND+'<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-apprenticeships" target="_blank" rel="noopener">rcvda/tees-valley-apprenticeships</a> and refresh as new DfE releases are folded in. Underlying DfE data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0).</div></div>';
