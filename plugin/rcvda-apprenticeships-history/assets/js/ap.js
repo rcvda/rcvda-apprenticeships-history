@@ -321,7 +321,7 @@ function render(host,D,geo){
     '<div class="grid">'+
       panel("c-level","Starts by level, "+yl,"Intermediate, advanced and higher (including degree) apprenticeships — the mix has shifted up the levels.",SRC)+
       panel("c-age","Starts by age, "+yl,"Under 19, 19–24 and 25+ — apprenticeships are now mostly an adult route.",SRC)+
-      panel("c-sex","Starts by sex, "+yl,"Male and female starts in each authority.",SRC)+
+      panel("c-sex","Starts by sex, "+yl,"Female and male starts in each authority.",SRC)+
     '</div>'+
     '<div class="band"><h3>'+vicon("users-round")+'Who and what — '+snap+' snapshot</h3><div class="rule"></div></div>'+
     '<div class="grid">'+
@@ -352,8 +352,8 @@ function render(host,D,geo){
   stackBar(host.querySelector("#c-level"),{areas:BORTV,totals:hfield(D,"starts",yl,BORTV),segs:LV.map(function(l,i){return{label:l,color:af(i),vals:catMap(D.by_level,l,yl,BORTV)};})});
   var AG=["Under 19","19-24","25+"];
   stackBar(host.querySelector("#c-age"),{areas:BORTV,totals:hfield(D,"starts",yl,BORTV),segs:AG.map(function(l,i){return{label:l,color:af([1,3,4][i]),vals:catMap(D.by_age,l,yl,BORTV)};})});
-  var SXl=["Male","Female"];
-  stackBar(host.querySelector("#c-sex"),{areas:BORTV,totals:hfield(D,"starts",yl,BORTV),segs:SXl.map(function(l,i){return{label:l,color:af([0,2][i]),vals:catMap(D.by_sex,l,yl,BORTV)};})});
+  var SXl=["Female","Male"];
+  stackBar(host.querySelector("#c-sex"),{areas:BORTV,totals:hfield(D,"starts",yl,BORTV),segs:SXl.map(function(l,i){return{label:l,color:af(i),vals:catMap(D.by_sex,l,yl,BORTV)};})});
 
   var eth=D.ethnicity||{}, ethKeys=Object.keys(eth[TV]||{});
   stackBar(host.querySelector("#c-eth"),{areas:BORTV,segs:ethKeys.map(function(k,i){var m={};BORTV.forEach(function(a){m[a]=eth[a]?eth[a][k]:null;});return{label:k,color:af(i%6),vals:m};})});

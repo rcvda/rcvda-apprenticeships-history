@@ -1445,68 +1445,68 @@
  },
  "ethnicity": {
   "Darlington": {
-   "Asian / Asian British": 20,
-   "Black / African / Caribbean / Black British": 0,
-   "Mixed / Multiple ethnic groups": 20,
+   "Asian or Asian British": 20,
+   "Black, African, Caribbean or Black British": 0,
+   "Mixed or multiple ethnic groups": 20,
+   "White": 810,
    "Other ethnic group": 0,
-   "Unknown": 10,
-   "White": 810
+   "Not known": 10
   },
   "Hartlepool": {
-   "Asian / Asian British": 10,
-   "Black / African / Caribbean / Black British": 0,
-   "Mixed / Multiple ethnic groups": 0,
+   "Asian or Asian British": 10,
+   "Black, African, Caribbean or Black British": 0,
+   "Mixed or multiple ethnic groups": 0,
+   "White": 690,
    "Other ethnic group": 0,
-   "Unknown": 0,
-   "White": 690
+   "Not known": 0
   },
   "Middlesbrough": {
-   "Asian / Asian British": 60,
-   "Black / African / Caribbean / Black British": 30,
-   "Mixed / Multiple ethnic groups": 20,
+   "Asian or Asian British": 60,
+   "Black, African, Caribbean or Black British": 30,
+   "Mixed or multiple ethnic groups": 20,
+   "White": 810,
    "Other ethnic group": 10,
-   "Unknown": 10,
-   "White": 810
+   "Not known": 10
   },
   "Redcar & Cleveland": {
-   "Asian / Asian British": 10,
-   "Black / African / Caribbean / Black British": 10,
-   "Mixed / Multiple ethnic groups": 10,
+   "Asian or Asian British": 10,
+   "Black, African, Caribbean or Black British": 10,
+   "Mixed or multiple ethnic groups": 10,
+   "White": 870,
    "Other ethnic group": 0,
-   "Unknown": 10,
-   "White": 870
+   "Not known": 10
   },
   "Stockton-on-Tees": {
-   "Asian / Asian British": 40,
-   "Black / African / Caribbean / Black British": 30,
-   "Mixed / Multiple ethnic groups": 30,
+   "Asian or Asian British": 40,
+   "Black, African, Caribbean or Black British": 30,
+   "Mixed or multiple ethnic groups": 30,
+   "White": 1300,
    "Other ethnic group": 0,
-   "Unknown": 10,
-   "White": 1300
+   "Not known": 10
   },
   "Tees Valley": {
-   "Asian / Asian British": 140,
-   "Black / African / Caribbean / Black British": 70,
-   "Mixed / Multiple ethnic groups": 80,
+   "Asian or Asian British": 140,
+   "Black, African, Caribbean or Black British": 70,
+   "Mixed or multiple ethnic groups": 80,
+   "White": 4480,
    "Other ethnic group": 10,
-   "Unknown": 40,
-   "White": 4480
+   "Not known": 40
   },
   "North East": {
-   "Asian / Asian British": 400,
-   "Black / African / Caribbean / Black British": 240,
-   "Mixed / Multiple ethnic groups": 260,
+   "Asian or Asian British": 400,
+   "Black, African, Caribbean or Black British": 240,
+   "Mixed or multiple ethnic groups": 260,
+   "White": 17350,
    "Other ethnic group": 60,
-   "Unknown": 270,
-   "White": 17350
+   "Not known": 270
   },
   "England": {
-   "Asian / Asian British": 28490,
-   "Black / African / Caribbean / Black British": 17450,
-   "Mixed / Multiple ethnic groups": 13200,
+   "Asian or Asian British": 28490,
+   "Black, African, Caribbean or Black British": 17450,
+   "Mixed or multiple ethnic groups": 13200,
+   "White": 285660,
    "Other ethnic group": 3740,
-   "Unknown": 4970,
-   "White": 285660
+   "Not known": 4970
   }
  },
  "ssa": {
