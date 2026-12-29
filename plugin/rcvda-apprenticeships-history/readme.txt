@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.2.5
+Stable tag: 0.2.6
 License: MIT
 
 The long-view apprenticeships retrospective for the five Tees Valley authorities (2010/11 onward).
@@ -21,6 +21,9 @@ breakdowns beyond total starts begin 2019/20; ethnicity and sector subject area 
 [rcvda_apprenticeships_history title="none"]    — suppress the masthead heading
 
 == Changelog ==
+
+= 0.2.6 =
+* New panel: live apprenticeship adverts per 100,000 working-age residents for each borough, Tees Valley, the North East and England, with the counts in the rollover. Counts refresh weekly from the DfE Display Advert API through the shared data repo.
 
 = 0.2.5 =
 Provider-funding series now starts in 2018/19, because DfE's 2017/18 file leaves out levy payments and is not comparable. Procured non-levy contracts are counted as non-levy, not other; totals are unchanged.

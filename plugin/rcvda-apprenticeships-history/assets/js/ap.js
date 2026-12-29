@@ -24,6 +24,7 @@ var DRAMP=["#e6e6e6","#b0b0b0","#727272","#333333"];
 var MAPPLATE="#f3f5f8";
 
 var SRC_REG=[
+  ["Find an apprenticeship","https://www.findapprenticeship.service.gov.uk/"],
   ["DfE Apprenticeships","https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25"],
   ["DfE FE data library","https://www.gov.uk/government/statistical-data-sets/fe-data-library-apprenticeships"],
   ["ONS Local Authority Districts","https://geoportal.statistics.gov.uk/datasets/ons::local-authority-districts-december-2024-boundaries-uk-bgc/about"],
@@ -225,7 +226,19 @@ function catMap(obj,cat,y,areas){var m={};(areas||BORTV).forEach(function(a){var
 function per1000Map(D,y,areas){var m={};(areas||AREAS).forEach(function(a){var r=D.per_capita[a]&&D.per_capita[a][y];m[a]=r&&r.per100k!=null?Math.round(r.per100k/10)/10:null;});return m;}
 function per1000Cnt(D,y,areas){var m={};(areas||AREAS).forEach(function(a){var r=D.per_capita[a]&&D.per_capita[a][y];m[a]=r?r.starts:null;});return m;}
 
+function vacStats(V,D){
+  var o={val:{},num:{},den:{}},L=V&&V.latest,ys=D.meta.cuts_years,y=ys[ys.length-1];
+  if(!L||!L.areas||!L.areas[TV])return null;
+  function pop(a){var r=D.per_capita[a]&&D.per_capita[a][y];return r?r.population:null;}
+  BORTV.concat([NE,ENG]).forEach(function(a){
+    var n=L.areas[a]?L.areas[a].adverts:null,p=a===TV?BOR.reduce(function(t,b){return t+(pop(b)||0);},0):pop(a);
+    if(a===ENG&&n!=null)n-=L.national_adverts||0;
+    o.num[a]=n;o.den[a]=p;o.val[a]=(n==null||!p)?null:Math.round(n/p*1e6)/10;});
+  o.date=new Date(L.date+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
+  o.tv=L.areas[TV].adverts;o.nat=L.national_adverts||0;return o;}
+
 function render(host,D,geo){
+  var LV0=vacStats(host._vac,D);
   var M=D.meta, SINCE=host.getAttribute("data-since")||"2020/21";
   function ord(y){return parseInt(String(y).slice(0,4),10);}
   var YEARS=M.cuts_years.filter(function(y){return ord(y)>=ord(SINCE);});
@@ -340,6 +353,7 @@ function render(host,D,geo){
       panel("c-ach","Achievement rate over time (England)","The share of apprentices who complete. Published nationally, not by borough.",SRC)+
       panel("c-levy","Levy vs non-levy starts (England and North East), "+yl,"Since 2017 larger employers fund apprenticeships through the apprenticeship levy. Share of starts in each area.",SRC)+
       '<div class="panel"><h3>By provider type (England and North East), '+yl+'</h3><p class="sub">Who delivers apprenticeship training \u2014 each provider type\u2019s share of starts.</p><div class="chart-host" id="c-prov"></div><p class="src">Source: '+linkSrc(SRC)+'</p></div>'+
+      (LV0?panel("c-livevac","Live apprenticeship adverts, "+LV0.date,commas(LV0.tv)+" adverts open across Tees Valley. Bars show adverts per 100,000 working-age residents. England leaves out "+commas(LV0.nat)+" adverts with no fixed workplace.","Find an apprenticeship, counted weekly by RCVDA; population from DfE Apprenticeships"):"")+
       panel("c-vac","Apprenticeship vacancies (England)","Vacancies and adverts posted on the national Find an apprenticeship service.",SRC)+
     '</div>'+
     FUND+'<div class="foot">'+vicon("database",16)+'<div><b>A living dashboard.</b> Figures are read from the open-data repo <a href="https://github.com/rcvda/tees-valley-apprenticeships" target="_blank" rel="noopener">rcvda/tees-valley-apprenticeships</a> and refresh as new DfE releases are folded in. Underlying DfE data under the Open Government Licence v3.0; compiled by RCVDA (data CC BY 4.0).</div></div>';
@@ -381,6 +395,7 @@ function render(host,D,geo){
     if(pTail.length){var tm={},tn={};pA.forEach(function(a){tm[a]=pTail.reduce(function(t,k){return t+pv(a,k);},0);tn[a]=pTail.map(function(k){return k+" "+commas(pv(a,k));}).join(" \u00b7 ");});pSegs.push({label:"Smaller types combined",color:af(3),vals:tm,note:tn});}
     stackBar(host.querySelector("#c-prov"),{areas:pA,nodim:true,pct:true,segs:pSegs});
   }else emptyPanel(host.querySelector("#c-prov"),"No data");
+  if(LV0)barChart(host.querySelector("#c-livevac"),{areas:BORTV.concat([NE,ENG]),val:LV0.val,num:LV0.num,den:LV0.den,unit:"adverts",denunit:"residents",vsuffix:" per 100,000"});
   var vac=D.context.vacancies&&D.context.vacancies[ENG];
   if(vac){var vy=Object.keys(vac).sort();lineChart(host.querySelector("#c-vac"),{labels:vy,zero:true,series:[{label:"Adverts",color:af(3),values:vy.map(function(k){return vac[k].adverts;})},{label:"Vacancies",color:af(0),values:vy.map(function(k){return vac[k].vacancies;})}]});}
   else emptyPanel(host.querySelector("#c-vac"),"No data");
@@ -421,8 +436,9 @@ function boot(host){
     var b=e.target.closest(".borkey .borchip");if(!b)return;var v=b.getAttribute("data-bor")||null;host._sel=(v&&host._sel!==v)?v:null;if(host._redraw)host._redraw();
   });
   document.addEventListener("click",function(e){var w=host.querySelector(".yearsel-wrap.is-open");if(w&&!w.contains(e.target))closeYear();});
-  Promise.all([loadJSON(src,fb),loadJSON(gsrc,gfb)]).then(function(res){
-    var D=res[0],geo=res[1];
+  var vsrc=/apprenticeships-data\.json/.test(src||"")?src.replace("apprenticeships-data.json","vacancies-live.json"):"";
+  Promise.all([loadJSON(src,fb),loadJSON(gsrc,gfb),vsrc?loadJSON(vsrc,"").catch(function(){return null;}):null]).then(function(res){
+    var D=res[0],geo=res[1];host._vac=res[2];
     if(host._sel===undefined)host._sel=null;
     if(host._yr===undefined)host._yr=null;
     if(host._fbasis===undefined)host._fbasis=(D.provider_funding&&D.provider_funding.basis_default)||"adjusted";

@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 0.2.6
+New panel: live apprenticeship adverts per 100,000 working-age residents for each borough, Tees Valley, the North East and England, with the counts in the rollover. Counts refresh weekly from the DfE Display Advert API through the shared data repo.
+
 ## 0.2.5
 Provider-funding series now starts in 2018/19, because DfE's 2017/18 file leaves out levy payments and is not comparable. Procured non-levy contracts are counted as non-levy, not other; totals are unchanged.
 
