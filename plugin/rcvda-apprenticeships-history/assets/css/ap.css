@@ -139,3 +139,4 @@ html[data-theme="dark"] .aptip{background:#e8eef6;color:#0a1322;border-color:rgb
 .rcvda-ap .grid>.panel:not(.wide) .chart-host{margin-top:0}
 .rcvda-ap .grid>.panel:not(.wide)>.src{grid-row:5}
 }
+@media (max-width:600px){.rcvda-ap .borkey{position:static}}

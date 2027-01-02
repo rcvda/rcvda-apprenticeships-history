@@ -2,7 +2,7 @@
 Contributors: RCVDA
 Requires at least: 6.0
 Tested up to: 6.6
-Stable tag: 0.2.8
+Stable tag: 0.2.9
 License: MIT
 
 The long-view apprenticeships retrospective for the five Tees Valley authorities (2010/11 onward).
@@ -21,6 +21,9 @@ breakdowns beyond total starts begin 2019/20; ethnicity and sector subject area 
 [rcvda_apprenticeships_history title="none"]    — suppress the masthead heading
 
 == Changelog ==
+
+= 0.2.9 =
+On phones the boroughs panel now scrolls away with the page instead of staying fixed over the charts. Tablets and computers are unchanged.
 
 = 0.2.8 =
 * Apprenticeship vacancies (England) corrected: every year was shown at double its true value, because the yearly total was added to the 12 months. 2025/26 is left out until the year is complete.

@@ -1,5 +1,8 @@
 # Changelog — RCVDA Apprenticeships — Long View
 
+## 2027-01-02 — v0.2.9 — Boroughs panel no longer covers the charts on phones
+On phones the boroughs panel now scrolls away with the page instead of staying fixed over the charts. Tablets and computers are unchanged. Same fix as rcvda-suspensions-exclusions v0.3.6.
+
 ## 0.2.8
 Apprenticeship vacancies (England) corrected: every year was shown at double its true value, because the yearly total was added to the 12 months. 2025/26 is left out until the year is complete.
 
